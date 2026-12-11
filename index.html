@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<script>document.documentElement.classList.add('js')</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Barrett Family History</title>
+<meta name="claude:search" content="A phone-friendly family history app with a pannable pedigree tree, a searchable list of everyone with their records and sources, surname lines traced back through north Kerry and Cork, and a DNA section showing how 23andMe relatives connect. It works like a genealogy app such as a family tree viewer, with tabs along the bottom and profile cards that slide up.">
+<meta name="theme-color" content="#2d6b64">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Barrett Family">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0BAMAAADP4xsBAAAAGFBMVEXx8/Hb7ent4Ollj4wua2Qta2Qsa2MlZV5o8Q4YAAAE60lEQVR42u2a324bRRTGv4nTNgr1ejY2aoUIduK0N+C4roPgpiIKvo+K4AGQEG+DKl4EHqCJcsFVgY3tgARIteJNQBVFjnfXEtRRvMPFev/M7K49OI4Uldkr7zdnfjuzc+bMOZuQz3BV1wIUWqEVWqEVWqEVWqEVWqEVWqEVWqEV+jqgF4X7vv+DUAAAs+QFfSLaqvu/Rm0KAE4omACAQSD0bABgopCCZrW9oKFiA2CbobBKALBKIBRcCsARheAi3PcQ5/y4O/65do9RwPnr0G8rf9IFLzw2AUa/OfOXbe2xmYpmdC9YVvfvjwBW/DZodO9oFKz4pBQob2oUbPXrULjHDZv3kNxJ2NArAnAjlr0q4DRLkSWnwOAgFFwr3fnIWaTjOwAG7UjrMQAS7T0qCo7cK6aibVP0TUsUXFE4URtdof+/aK0q7AUWjQkl0Z74mzaIbmb6qBe6PEmrRQRi8Q93B20AKxFhbUIM+XkztCu0Adha2Jo3AbYS7vSTKoBsLTQwH3HxOvNu9O5W7ddgcrtDgLy8G0QRe3cIkFMtOErWPxgC5HQ09IX7uWE6mv1eerV84xfrIVn+tLUE4NbbjHDCzco/ZPmPF06NLO94wvu+8NaHvy2lH2Akm2ngGbAFGDoAkM4GtZ5hoU7YWDA2qHXRQp2ww7GwBTwH2QJr0knHLhkZCwB6Xf941jvIAHBb6YIBrwuhk5MFojsASHju63D4RCBBIACorjb6f0zMxk7Yj/pnokl/6viS0StcqPgzabbrUYvv5dGHU2d7ONMLIWBG6tz9FMQQcgoqhWZxmJB9dOMWloyH5DI1Uco85O/LD0SL/ANbAs02tmNaI5qgIduITX9xx5J5Ib3buv+OdT+Z4xPnpi1aoEmlltH08vzqV7hZGcdq4Z1peQBA5QnuZ6PFx1TnI+vB0i2U+HKF8+qIRV/Wr/sAwHLithR3K8umW6jIdw2Cah8Aiv4iJXiW5zOrvoUujfZq3gsA9UjhGyV7RfC5b9GzJdF+zUtyF3sAUCiKPR2vCHYDCzdhy5CEv/47L7v8etQZ35Ot/CBYfG5KLSN7rysE55Y4pjdaQtD9TiqogpyJQk+oPQcH4rM6JSm00xIVTRRi02e5Wf36SIh8aqMrtEJPvDb5W3tWtBZLuxxRiEUMYstFvhVRyAsxIxtLw8rdOIcvSb0RnN6whGzy1ZLQS/yktzuUO2Wy1X0vPc9lSgBQWBWmS44/PgAAt5UrAwC22rKJ2WEDAC4M604DAHqm2JEeNQDgvGktbgNAh8oeu7oBAFUARkquqBkAUPEt5E906F5xkJyBwi+HJ1qojf5ap5Ohq9AJjewy6POnVzbq/hW9a5Kn03qTSS8sHU2Ovpg+si9X6Syj1looTUN3zAlTmvDftWLKyvaxRePBZpZlZGUOxEb7yAjS8awe0uFvq3Fp1lELHafEUBWeLhmeuP1eDL9R6HNC98ceF5S/GH+7vjSalZ97CQ0FRuM6eKdJ54F2+kaQK/043qfYNqf2S0jMxEHf3YuXsi9ui7naTB6iJRTJzJ6H8zmJX2Y7xTmgSeIR2Kdqoyu0QifHEJK4keaBjhe/AJBvz+OFJP6hqjSPUZOfagmDfjSXoyBbiT+/0J4LmnilLXf1JOK1zLGbM+KPo/NBS6UGaqMrtEIrtEIrtEIrtEJfW/S/g9Z4+B9bXocAAAAASUVORK5CYII=">
+<link rel="icon" type="image/svg+xml" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap">
+<style>
+/* VOICE: warm, careful, archival; a family keepsake that reads like a well-kept parish register.
+   IDEA: a pocket genealogy app: the pedigree chart is the home screen, every person is a record card.
+   PICTURE: the pannable pedigree itself, paternal teal and maternal plum, DNA links dotted indigo.
+   COLOUR and TYPE: teal / plum / indigo on a soft green-grey ground; Source Serif 4 names, Public Sans UI.
+   LAYOUT: app shell: slim header, one view at a time, tab bar at the foot, profiles slide up as sheets. */
+:root{
+  --bg:#eef1ef; --canvas:#f5f7f5; --surface:#fff; --fg:#1d2723; --muted:#5d6b65; --line:#9aa8a2; --rule:#d9e0dc;
+  --pat:#2d6b64; --pat-soft:#d6ebe7; --mat:#7b4a6b; --mat-soft:#f0dde9;
+  --dna:#4553c4; --dna-soft:#e3e6fb; --warn:#9a6a12; --you:#1d2723; --you-fg:#fff;
+  --shadow:0 1px 2px rgba(20,40,32,.08),0 2px 8px rgba(20,40,32,.06);
+  --f-name:"Source Serif 4",Georgia,serif; --f-ui:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --sat:env(safe-area-inset-top,0px); --sab:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#141a18; --canvas:#18201d; --surface:#212b27; --fg:#e6ece9; --muted:#9dafa7; --line:#5c6d66; --rule:#2e3a35;
+  --pat:#6fc0b5; --pat-soft:#1f3b37; --mat:#d49cc2; --mat-soft:#3b2635; --dna:#9aa5ff; --dna-soft:#262b52; --warn:#e0b25a;
+  --you:#e6ece9; --you-fg:#141a18; --shadow:0 1px 2px rgba(0,0,0,.4),0 2px 10px rgba(0,0,0,.3); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141a18; --canvas:#18201d; --surface:#212b27; --fg:#e6ece9; --muted:#9dafa7; --line:#5c6d66; --rule:#2e3a35;
+  --pat:#6fc0b5; --pat-soft:#1f3b37; --mat:#d49cc2; --mat-soft:#3b2635; --dna:#9aa5ff; --dna-soft:#262b52; --warn:#e0b25a;
+  --you:#e6ece9; --you-fg:#141a18; --shadow:0 1px 2px rgba(0,0,0,.4),0 2px 10px rgba(0,0,0,.3); color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 var(--f-ui);overflow:hidden;display:flex;flex-direction:column;height:100dvh}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--dna);outline-offset:2px}
+.top{display:flex;align-items:center;gap:12px;padding:calc(10px + var(--sat)) 16px 10px;background:var(--surface);border-bottom:1px solid var(--rule)}
+.top h1{font:700 20px/1.1 var(--f-name);margin:0;letter-spacing:-.01em}
+.top p{margin:2px 0 0;color:var(--muted);font-size:12.5px}
+.top .grow{flex:1}
+.ibtn{width:40px;height:40px;border-radius:50%;border:1px solid var(--rule);background:var(--canvas);display:grid;place-items:center;cursor:pointer;flex:none}
+.ibtn svg{width:20px;height:20px}
+.views{flex:1;position:relative;min-height:0}
+.view{position:absolute;inset:0;overflow-y:auto;-webkit-overflow-scrolling:touch}
+.view[hidden]{display:none}
+.pad{padding:16px;max-width:760px;margin:0 auto}
+.tabs{display:flex;background:var(--surface);border-top:1px solid var(--rule);padding-bottom:var(--sab)}
+.tabs button{flex:1;border:0;background:none;padding:8px 0 7px;display:grid;justify-items:center;gap:2px;font-size:11.5px;font-weight:600;color:var(--muted);cursor:pointer;min-height:54px}
+.tabs svg{width:24px;height:24px}
+.tabs button[aria-current="page"]{color:var(--pat)}
+
+/* tree */
+#v-tree{overflow:hidden;display:flex;flex-direction:column}
+#v-tree[hidden]{display:none}
+.chips{display:flex;gap:6px;padding:8px 12px;overflow-x:auto;background:var(--surface);border-bottom:1px solid var(--rule);scrollbar-width:none;flex:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;border:1px solid var(--rule);background:var(--canvas);border-radius:999px;padding:8px 13px;font-size:13px;cursor:pointer;line-height:1.1;white-space:nowrap;min-height:36px}
+.chip[aria-pressed="true"]{background:var(--dna-soft);border-color:var(--dna)}
+.chip.sq{width:36px;padding:8px 0;text-align:center}
+.stage{flex:1;position:relative;overflow:hidden;background:var(--canvas);touch-action:none;cursor:grab;background-image:radial-gradient(var(--rule) 1px,transparent 1px);background-size:22px 22px}
+.world{position:absolute;left:0;top:0;transform-origin:0 0}
+svg.links{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+.links path{fill:none;stroke:var(--line);stroke-width:1.6}
+.links path.prob{stroke-dasharray:6 5}
+.links path.dna{stroke:var(--dna);stroke-dasharray:3 5;stroke-width:1.8}
+.world.nodna .card.dna,.world.nodna .links .dna{display:none}
+.genlabel{position:absolute;width:120px;text-align:right;font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.sidelabel{position:absolute;font-size:12px;font-weight:600;padding:5px 12px;border-radius:999px}
+.sidelabel.p{color:var(--pat);background:var(--pat-soft)}.sidelabel.m{color:var(--mat);background:var(--mat-soft)}
+.card{position:absolute;width:176px;min-height:72px;background:var(--surface);border:1.5px solid var(--rule);border-radius:10px;box-shadow:var(--shadow);display:flex;gap:9px;align-items:flex-start;padding:9px 10px;cursor:pointer;transition:opacity .2s}
+.av{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700}
+.av.p{background:var(--pat-soft);color:var(--pat)}.av.m{background:var(--mat-soft);color:var(--mat)}
+.av.dna{background:var(--dna-soft);color:var(--dna)}.av.you{background:var(--you);color:var(--you-fg)}
+.card .tx{flex:1}
+.card .nm{font:600 14px/1.2 var(--f-name);overflow-wrap:anywhere}
+.card .yr{font-size:11.5px;margin-top:2px;font-variant-numeric:tabular-nums}
+.card .rl{font-size:10.5px;color:var(--muted);margin-top:2px}
+.card.partial{border-style:dashed;border-color:var(--line)}
+.card.dna{border-style:dashed;border-color:var(--dna)}
+.card.you{background:var(--you);border-color:var(--you);color:var(--you-fg)}
+.card.you .yr,.card.you .rl{color:var(--you-fg);opacity:.8}
+.card.you .av{background:var(--you-fg);color:var(--you)}
+.tag{display:inline-block;font-size:10px;font-weight:600;border-radius:999px;padding:1px 7px;margin-top:4px;background:var(--dna-soft);color:var(--dna)}
+.card .list{margin-top:4px;display:grid;gap:3px}
+.card .list div{display:flex;justify-content:space-between;gap:6px;font-size:11px}
+.card .list b{font-weight:600;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.card .list span{color:var(--dna);flex:none}
+.world.focus .card:not(.hl){opacity:.25}
+.card.sel{border-color:var(--dna);border-style:solid;box-shadow:0 0 0 3px var(--dna-soft),var(--shadow)}
+.legend{position:absolute;left:12px;bottom:12px;background:var(--surface);border:1px solid var(--rule);border-radius:10px;padding:9px 12px;display:grid;gap:5px;font-size:12px;box-shadow:var(--shadow);max-width:calc(100% - 24px)}
+.legend[hidden]{display:none}
+.legend .row{display:flex;align-items:center;gap:8px}
+.sw{width:22px;height:13px;border-radius:4px;border:1.5px solid var(--rule);background:var(--surface);flex:none}
+.sw.partial{border-style:dashed;border-color:var(--line)}.sw.dna{border-style:dashed;border-color:var(--dna)}
+.hint{position:absolute;right:12px;top:12px;background:var(--surface);border:1px solid var(--rule);border-radius:999px;padding:6px 12px;font-size:12px;color:var(--muted);box-shadow:var(--shadow);pointer-events:none;transition:opacity .6s}
+
+/* lists */
+.search{position:sticky;top:0;z-index:2;background:var(--bg);padding:12px 16px 8px;max-width:760px;margin:0 auto}
+.search input{width:100%;font-size:16px;padding:12px 14px 12px 40px;border-radius:12px;border:1px solid var(--rule);background:var(--surface) no-repeat 13px center/18px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235d6b65' stroke-width='2'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='m20 20-3.5-3.5'/%3E%3C/svg%3E")}
+.filters{display:flex;gap:6px;margin-top:8px;overflow-x:auto;scrollbar-width:none}
+.count{color:var(--muted);font-size:12.5px;margin:8px 2px 0}
+h2.sec{font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin:22px 4px 8px;font-weight:600}
+h2.sec:first-child{margin-top:4px}
+.group{background:var(--surface);border:1px solid var(--rule);border-radius:14px;overflow:hidden}
+.prow{display:flex;align-items:center;gap:12px;width:100%;text-align:left;border:0;border-top:1px solid var(--rule);background:none;padding:11px 14px;cursor:pointer;min-height:60px}
+.prow:first-child{border-top:0}
+.prow .tx{flex:1}
+.prow b{display:block;font:600 16px/1.25 var(--f-name)}
+.prow small{display:block;color:var(--muted);font-size:13px;line-height:1.35}
+.prow .snip{color:var(--fg);opacity:.8;font-size:12.5px;margin-top:2px}
+.prow .chev{color:var(--line);font-size:22px;flex:none}
+.empty{text-align:center;color:var(--muted);padding:40px 16px}
+
+/* lines */
+.intro h2{font:700 28px/1.1 var(--f-name);margin:6px 0 6px;text-wrap:balance}
+.intro p{color:var(--muted);margin:0 0 4px;max-width:60ch}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:8px;margin:16px 0 4px}
+.stat{background:var(--surface);border:1px solid var(--rule);border-radius:12px;padding:10px 12px}
+.stat b{display:block;font:700 24px/1.1 var(--f-name)}
+.stat span{font-size:12.5px;color:var(--muted)}
+.lines{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.line{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:14px 14px 8px;border-top:4px solid var(--pat)}
+.line.m{border-top-color:var(--mat)}
+.line h3{font:700 20px/1.1 var(--f-name);margin:0}
+.line .home{color:var(--muted);font-size:13px;margin:3px 0 8px}
+.line ol{list-style:none;margin:0;padding:0;position:relative}
+.line ol::before{content:"";position:absolute;left:7px;top:14px;bottom:20px;border-left:2px solid var(--rule)}
+.line li button{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;border:0;background:none;padding:7px 0;cursor:pointer;min-height:44px}
+.line .dot{width:16px;height:16px;border-radius:50%;background:var(--surface);border:2px solid var(--pat);flex:none;margin-top:3px;position:relative}
+.line.m .dot{border-color:var(--mat)}
+.line li:last-child .dot{background:var(--pat)}.line.m li:last-child .dot{background:var(--mat)}
+.line li b{display:block;font:600 15px/1.25 var(--f-name)}
+.line li small{display:block;color:var(--muted);font-size:12.5px}
+
+/* dna */
+.cl{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:14px;margin-bottom:10px}
+.cl h3{font:700 18px/1.2 var(--f-name);margin:0 0 2px}
+.cl .meta{font-size:12.5px;color:var(--dna);font-weight:600;margin-bottom:8px}
+.cl ul,.sheet ul{margin:0;padding-left:18px;display:grid;gap:5px;line-height:1.45}
+.btn{border:1px solid var(--dna);background:var(--dna-soft);color:var(--fg);border-radius:999px;padding:9px 15px;font-size:13.5px;font-weight:600;cursor:pointer;margin-top:10px;min-height:40px}
+.note{color:var(--muted);font-size:13px;line-height:1.5}
+
+/* sheet */
+.scrim{position:fixed;inset:0;background:rgba(10,20,16,.4);opacity:0;pointer-events:none;transition:opacity .2s;z-index:20}
+.scrim.open{opacity:1;pointer-events:auto}
+.sheet{position:fixed;left:0;right:0;bottom:0;max-height:90dvh;overflow-y:auto;background:var(--surface);border-radius:18px 18px 0 0;z-index:21;
+  padding:8px 18px calc(28px + var(--sab));transform:translateY(105%);transition:transform .25s ease;box-shadow:0 -8px 30px rgba(0,0,0,.2);visibility:hidden}
+.sheet.open{transform:none;visibility:visible}
+.grab{width:40px;height:5px;border-radius:3px;background:var(--rule);margin:2px auto 10px}
+.sheet .close{position:sticky;top:0;float:right;margin:-2px -6px 0 8px;z-index:1;background:var(--surface)}
+.sheet h2{font:700 24px/1.15 var(--f-name);margin:4px 0 2px;text-wrap:balance}
+.sheet .sub{color:var(--muted);font-size:14px;margin-bottom:8px}
+.sheet h3{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:20px 0 7px;font-weight:600}
+.sheet p{margin:0 0 8px;line-height:1.55}
+.status{display:inline-block;font-size:11.5px;font-weight:600;padding:2px 10px;border-radius:999px;border:1px solid var(--rule)}
+.status.doc{background:var(--pat-soft);color:var(--pat);border-color:transparent}
+.status.partial{color:var(--muted);border-style:dashed}
+.status.dna{background:var(--dna-soft);color:var(--dna);border-color:transparent}
+.kv{display:grid;grid-template-columns:92px 1fr;gap:5px 12px;font-size:14px;margin:0}
+.kv dt{color:var(--muted)}.kv dd{margin:0}
+.fam{display:flex;flex-wrap:wrap;gap:6px}
+.fam button{display:flex;align-items:center;gap:8px;border:1px solid var(--rule);background:var(--canvas);border-radius:999px;padding:4px 12px 4px 4px;cursor:pointer;font-size:13.5px;min-height:40px}
+.fam .av{width:30px;height:30px;font-size:11px}
+.fam small{color:var(--muted);font-size:11.5px;display:block;line-height:1.1}
+.steps{counter-reset:s;list-style:none;padding:0!important}
+.steps li{counter-increment:s;padding-left:30px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:0;top:1px;width:21px;height:21px;border-radius:50%;background:var(--pat-soft);color:var(--pat);font-size:12px;font-weight:700;display:grid;place-items:center}
+
+
+/* no-script reading copy (iPhone file preview, email previews) */
+.nojs{display:none}
+html:not(.js) body{height:auto;overflow:auto;display:block}
+html:not(.js) .views,html:not(.js) .tabs,html:not(.js) #b-about,html:not(.js) .scrim,html:not(.js) .sheet{display:none}
+html:not(.js) .nojs{display:block;max-width:760px;margin:0 auto;padding:16px 16px 48px}
+.nojs .lead{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:14px 16px;margin:0 0 8px}
+.nojs details{background:var(--surface);border:1px solid var(--rule);border-radius:12px;margin:0 0 8px;padding:0 14px}
+.nojs summary{cursor:pointer;padding:12px 0;list-style:none}
+.nojs summary::-webkit-details-marker{display:none}
+.nojs summary b{font:600 16px/1.3 var(--f-name);display:block}
+.nojs summary small{color:var(--muted);font-size:13px}
+.nojs details[open] summary{border-bottom:1px solid var(--rule);margin-bottom:8px}
+.nojs details>div{padding-bottom:12px}
+.nojs h3{font-size:11.5px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+.nojs ul{margin:0;padding-left:18px;line-height:1.5}
+.nojs .p summary{border-left:4px solid var(--pat);padding-left:10px;margin-left:-14px}
+.nojs .m summary{border-left:4px solid var(--mat);padding-left:10px;margin-left:-14px}
+.nojs .dna summary{border-left:4px solid var(--dna);padding-left:10px;margin-left:-14px}
+@media (min-width:900px){
+  .sheet{left:auto;top:0;width:420px;max-height:none;border-radius:0;transform:translateX(105%);padding-top:calc(18px + var(--sat))}
+  .grab{display:none}
+}
+@media (max-width:640px){.legend{display:none}.legend.show{display:grid}}
+@media (prefers-reduced-motion:reduce){.sheet,.scrim,.card{transition:none}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="grow">
+    <h1>Barrett Family History</h1>
+    <p>Seven generations · Kerry and Cork · DNA</p>
+  </div>
+  <button class="ibtn" id="b-about" aria-label="About and how to install">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>
+  </button>
+</header>
+
+<main class="views">
+  <section class="view" id="v-tree" aria-label="Family tree">
+    <div class="chips" role="toolbar" aria-label="Tree view">
+      <button class="chip" data-fit="you">Close family</button>
+      <button class="chip" data-fit="pat">Paternal side</button>
+      <button class="chip" data-fit="mat">Maternal side</button>
+      <button class="chip" data-fit="all">Whole tree</button>
+      <button class="chip sq" id="z-out" aria-label="Zoom out">−</button>
+      <button class="chip sq" id="z-in" aria-label="Zoom in">+</button>
+      <button class="chip" id="b-dna" aria-pressed="true">DNA relatives</button>
+      <button class="chip" id="b-leg" aria-pressed="false">Key</button>
+    </div>
+    <div class="stage" id="stage" aria-label="Family tree. Drag to move, pinch or scroll to zoom, tap a person for their records.">
+      <div class="world" id="world"><svg class="links" id="links"></svg></div>
+      <div class="legend" id="legend">
+        <div class="row"><span class="sw"></span>Documented (census, church or civil record)</div>
+        <div class="row"><span class="sw partial"></span>Probable, still to prove</div>
+        <div class="row"><span class="sw dna"></span>DNA relative or DNA-inferred link</div>
+        <div class="row" style="color:var(--muted)">Dashed lines are probable links</div>
+      </div>
+      <div class="hint" id="hint">Drag to move · pinch to zoom · tap a person</div>
+    </div>
+  </section>
+
+  <section class="view" id="v-people" hidden aria-label="People">
+    <div class="search">
+      <input id="q" type="search" placeholder="Search names, places, records…" autocomplete="off" aria-label="Search people and records">
+      <div class="filters" role="group" aria-label="Filter">
+        <button class="chip" data-f="all" aria-pressed="true">Everyone</button>
+        <button class="chip" data-f="p" aria-pressed="false">Paternal</button>
+        <button class="chip" data-f="m" aria-pressed="false">Maternal</button>
+        <button class="chip" data-f="dna" aria-pressed="false">DNA</button>
+      </div>
+      <div class="count" id="count"></div>
+    </div>
+    <div class="pad" id="plist" style="padding-top:0"></div>
+  </section>
+
+  <section class="view" id="v-lines" hidden aria-label="Family lines">
+    <div class="pad" id="lines"></div>
+  </section>
+
+  <section class="view" id="v-dna" hidden aria-label="DNA">
+    <div class="pad" id="dna"></div>
+  </section>
+</main>
+
+<nav class="tabs" aria-label="Sections">
+  <button data-tab="tree"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="9" y="3" width="6" height="4" rx="1"/><rect x="3" y="16" width="6" height="4" rx="1"/><rect x="15" y="16" width="6" height="4" rx="1"/><path d="M12 7v4M6 16v-3h12v3"/></svg>Tree</button>
+  <button data-tab="people"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3.2"/><path d="M3 19c.6-3.4 3-5 6-5s5.4 1.6 6 5"/><circle cx="17" cy="9" r="2.4"/><path d="M16 14c2.6 0 4.4 1.4 5 4"/></svg>People</button>
+  <button data-tab="lines"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="5" r="2"/><circle cx="6" cy="12" r="2"/><circle cx="6" cy="19" r="2"/><path d="M6 7v3M6 14v3M11 5h9M11 12h9M11 19h9"/></svg>Lines</button>
+  <button data-tab="dna"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 3c0 6 10 6 10 12 0 3-2 5-2 6M17 3c0 6-10 6-10 12 0 3 2 5 2 6M8.5 7h7M8.5 17h7"/></svg>DNA</button>
+</nav>
+
+<div class="scrim" id="scrim"></div>
+<aside class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Details"></aside>
+
+<script>
+{
+const U=196, CW=176, CH=72, ROW=156, MX=190, MY=70;
+const P=[
+ {id:'robert',n:'Robert Barrett',y:'b. 1984',gen:0,x:13.65,side:'p',st:'you',rl:'You',
+  f:{Born:'1984, Cork City',Education:'Biochemistry; MSc Brewing & Distilling, Heriot-Watt University',Career:'Cooley and Kilbeggan; Central City (Vancouver); The Shed (Drumshanbo); Renegade Rum (Grenada)'},facts:['Co-founder and head distiller, Rebel City Distillery (2020)','Shortlisted for Distiller of the Year, The Spirits Business Awards 2026 (one of four worldwide)','Created Maharani Gin, Rebel City Absinthe and Maharani Pomelo Vodka','Part-time lecturer in spirit production, MTU','23andMe: 1,502 DNA relatives','Ancestry: 98.5% Irish; strongest regions Southern Munster (Cork and parts of Kerry) and Southwest Munster (Kerry and Limerick)','Paternal haplogroup (Barrett male line): R-CTS241, common in 23andMe’s Southern Munster group','Maternal haplogroup (Coughlan–Corkery female line): H'],src:['Family History v29','23andMe Ancestry Composition and haplogroup reports']},
+ {id:'bhagya',n:'Bhagya Barrett (née Vasavan Rajeev)',y:'Co-founder, Rebel City',gen:0,x:14.75,side:'p',st:'doc',rl:'Wife',
+  f:{Family:'Kollam, Kerala',Education:'MBA, Ireland (2013)',Role:'Co-founder and Creative & Brand Director, Rebel City Distillery'},facts:['Earlier career in IT: team manager with Tata Consultancy Services, Chennai, with a posting to Madrid; later a programme manager in Ireland','Came to Ireland in 2013; met Robert in June 2015 in Limerick','Co-founded Rebel City Distillery with Robert in 2020, in the former Ford factory, Cork','Creator of Maharani Gin, blending Irish gin with Kerala botanicals from women’s collectives'],src:['Image magazine interview','Business Post commercial report']},
+ {id:'emma',n:'Emma Barrett',y:'b. 1980 · Design director, photographer',gen:0,x:12.55,side:'p',st:'doc',rl:'Sister',
+  f:{Born:'11 April 1980, Cork',Education:'Design Communications (Hons), Athlone IT, 2005; photography, RMIT Melbourne, 2011–13',Home:'London (from 2016), after about ten years in Melbourne'},facts:['Design and creative director for Superunion, FutureBrand, DesignStudio, R/GA and Ogilvy; Head of Design with BBC Studios','Clients include Adidas, Chelsea FC, Jack Daniel’s, Topshop, the Melbourne Theatre Company and the National Gallery of Victoria','Photobook In Search of Stillness: runner-up, Asia Pacific Photobook Archive student competition, 2013'],src:['Portfolio and professional profiles']},
+ {id:'brendan',n:'Brendan Barrett',y:'b. 1948',gen:1,x:7.4,side:'p',st:'doc',rl:'Father',
+  f:{Born:'1948, The Kerries, Tralee','Full name':'James Brendan Barrett, B.E.',Career:'Ascon from c. 1976; Managing Director 1986–2009',Spouse:'Carmel Mulvihill'},facts:['Eldest of five children of Michael Barrett and Annie O’Connell','Appointed Managing Director of Ascon Ltd, June 1986, after ten years in senior roles there','Bought Rohan Construction in March 1993 and merged it with Ascon’s building division as Rohcon; led Ascon/Rohcon (later HBG Ascon, then BAM Contractors, 2008)','Projects included the Tralee Aqua Dome (1993), Fenit new quay (1997), Punchestown, Temple Bar and the rebuilding of Cork County Hall (2006)','Retired at the end of December 2009, succeeded by Theo Cullinane','Mentored his son Robert in setting up Rebel City Distillery and helped redevelop the building (Evening Echo, 2022)'],sib:['Maurice (farmer; founded the Kerries golf course, 1993)','Eileen','Julienne','Dan (named for Daniel O’Connell)'],src:['Family knowledge','Irish Press & Irish Examiner, 13 Jun 1986','Irish Press, 2 Mar 1993','Kerryman, 2 Apr 1993','Irish Examiner, 21 Aug 2009','Kerryman obituary of Michael Barrett, 12 Mar 1976']},
+ {id:'carmel',n:'Carmel Barrett (née Mulvihill)',y:'b. 1949 · Artist',gen:1,x:19.9,side:'m',st:'doc',rl:'Mother',
+  f:{Occupation:'Artist',Education:'Fine Art degree, Crawford College of Art, Cork',Born:'1949, Cork City',Home:'Verdon Row, Wellington Road, Cork (childhood)',Spouse:'Brendan Barrett'},facts:['An artist, with a degree in Fine Art from the Crawford College of Art, Cork','Named as “his wife Carmel” beside Brendan, “chief of Ascon”, in the Irish Independent, 2001','In the wedding party when her sister Sheila married Richard Vereker, Holy Family Church, Military Hill, 1969'],sib:['Mary (m. Prendergast)','Sheila (m. Richard Vereker of Davidstown, Co. Kilkenny, 1969)','Joseph (Cornelius Joseph): called to Garda training at Templemore, Dec 1967; educated at Coláiste Chríost Rí and North Monastery','John'],src:['Family knowledge','Evening Echo, 27 Dec 1967','Irish Examiner, 1 Sep 1969','Philip Mulvihill death notice, Irish Examiner 12 May 1997']},
+
+ {id:'michaelB',n:'Michael Barrett',y:'1910 – 1976',gen:2,x:3,side:'p',st:'doc',rl:'Paternal grandfather',
+  f:{Born:'16 Jun 1910, Rathscannel',Died:'9 Mar 1976',Home:'Kerries, Tralee',Spouse:'Annie O’Connell, m. 22 Nov 1947'},
+  facts:['Birth registered 15 Sep 1910, Ardfert district; mother Ellen, formerly Slattery','1911 census: aged 9 months at 3 Rathscannel, Killahan','Married 22 Nov 1947, Lismore Church, Listowel. Officiated by Fr Maurice Slattery SMA (Superior General of the SMA); witnesses William Barrett and Kathleen O’Connell','Commemorated on the Kyrie Eleison crypt plaque','Died at the Bon Secours Hospital, Tralee; obituary calls him a farmer “with a progressive outlook in the science of farming”; long-time Lee Strand Co-op committee member','Children named in 1976: Brendan, Maurice, Dan, Eileen and Julien'],
+  sib:['Timothy, b. ~1908 (probably T. F. Barrett, d. 17 Feb 1974)','Mary (Mai), b. ~1909; m. James O’Connor, insurance agent, St John’s, Tralee, 26 Feb 1938','William, d. 27 Aug 1976','James, d. 19 Oct 1988','Maisie, d. 14 Dec 1994','Kitty O’Keeffe (née Barrett), hairdresser, m. Kerry footballer Frank O’Keeffe 1948, d. 1 Jun 2006','1976 obituary lists brothers William, Maurice and James, and sisters Mrs Mai O’Connor, Mrs Kitty O’Keeffe, Sr M. Brendan (Australia) and Sr M. Desmond OP (England)'],src:['Birth certificate 1910','Census 1911','Marriage certificate 1947','Kyrie Eleison crypt plaque','Kerryman 12, 19 & 26 Mar 1976']},
+ {id:'annie',n:'Anna (Annie) O’Connell',y:'1909 – 1991',gen:2,x:11.8,side:'p',st:'doc',rl:'Paternal grandmother',
+  f:{Born:'8 Sep 1909, Cloughcannon',Died:'12 Jan 1991',Spouse:'Michael Barrett'},
+  facts:['1911 census: aged 1 at Granshagh, Ballinclogher','Photographed with daughter Eileen at The Kerries, 1978 (Kerryman)','Commemorated on the Kyrie Eleison crypt plaque'],sib:['John, b. 3 Feb 1906, Cloghercannon','Bridget, b. 6 Apr 1907, Cloghercannon; later Mrs McCarthy of Finuge, Lixnaw','Mary Anne, b. 13 May 1911','Edmond, b. 26 Apr 1913','Catherine Mary (Kathleen), b. 20 Apr 1917; witness at the 1947 wedding','Daniel Patrick, b. 23 Mar 1919, Granshagh'],src:['Civil birth 1909','Census 1911','Marriage certificate 1947']},
+ {id:'mulv',n:'Philip Mulvihill',y:'1906 – 1997',gen:2,x:17.8,side:'m',st:'doc',rl:'Maternal grandfather',
+  f:{Baptised:'27 Oct 1906, Moyvane RC',Home:'Gortdromasillahy, Newtownsandes → 1 Verdon Row, Wellington Road, Cork',Died:'9 May 1997, St Patrick’s Hospital, Cork; buried St Oliver’s',Spouse:'Hanna Maria (Josephine) Coughlan, m. 30 Jan 1941'},
+  facts:['Baptism: father Cornelius Mulvihill, mother Mary Healy; sponsors Cornelius and Helen Shine','Joined the Garda c. 1926: Cork city, Dublin, Midleton, then Macroom (by 1937), Youghal and Mitchelstown','Married 30 Jan 1941, St Joseph’s, Mayfield, Cork (Rev. Timothy F. O’Connor CC, the bride’s cousin); witnesses John G. Stack and Kathleen Coughlan','Promoted Sergeant May 1946 and put in charge at Eyeries; moved to Drimoleague Sept 1949; retired Dec 1956 after 30 years','Service (1917–21) Medal, issued 1945, for B Company (Newtownsandes), 6th Battalion, Kerry No. 1 Brigade IRA; he was only 13–14 in 1920–21, so probably a scout or messenger','Nephew Con Kearney kept goal for Cork in the 1951 All-Ireland semi-final','Death notice: husband of Josephine; father of Mary (Prendergast), Sheila (Vereker), Joseph, Carmel (Barrett) and John'],
+  sib:['Daniel (Danny), b. 22 Nov 1899, d. 1996: IRA Section Leader, Newtownsandes Company (Service Medal 1972), emigrated 1920; Chicago Fire Dept lieutenant; co-founder of Comhaltas in North America','Mary (m. O’Brien), b. ~1901, d. before 1973','Patrick, b. ~1903, Chicago, d. before 1973','William (Bill), ~1905–1973: Chicago Police Dept; m. Catherine Galvin','Margaret, b. ~1908','Cornelius (Connie), ~1910–1973, d. Kilbaha (Kerryman, Nov 1973)','Jane, b. 1911','Rita (m. Dalton), Chicago','Catherine (m. Kearney), Ireland; son Con Kearney, Cork goalkeeper','Jannie / Jenny (m. Carroll), Ireland; sons Brendan and Cornelius O’Carroll','Maurice, Ireland','Sr Mary St Rita, Good Shepherd Sisters, Waterford; d. 26 Jun 1996'],
+  src:['Moyvane RC baptism 1906 (KY-RC-BA-416911)','Census 1911','Civil marriage 1941','Irish Newspaper Archives: Southern Star, Evening Echo, Irish Examiner, Kerryman 1937–1997','Chicago Tribune obituary of William Mulvihill, 23 May 1973']},
+ {id:'josephine',n:'Hanna Maria “Josephine” Coughlan',y:'b. 15 May 1913',gen:2,x:22,side:'m',st:'doc',rl:'Maternal grandmother',
+  f:{Born:'15 May 1913, Coolehane, Macroom',Died:'after Sept 1997 (she survived Philip; family memory of ~1996 is too early)',Spouse:'Philip Mulvihill'},
+  facts:['Birth certificate registers her as Hanna Maria; mother Julia, formerly Corkery','Married as Hannah (1941); “Miss H. M. Coughlan, Sullane View, Macroom” in the Southern Star','Known in the family as Josephine, probably her confirmation or house name','1926 census: “Josephine”, aged 12, at Coolehane','Named as Josephine in Philip’s 1997 death notice'],
+  sib:['Margaret (Madge), b. ~1909','James, b. ~1910 (gave her away in 1941)','Kate / Kathleen (bridesmaid and witness 1941)','Tim, b. ~1916','Michael, b. ~1917'],
+  src:['Civil birth 1913 (No. 01591857)','Census 1926','Civil marriage 1941','Southern Star, 8 Feb 1941']},
+
+ {id:'jamesB3',n:'James Barrett',y:'1879 – 1960',gen:3,x:4.5,side:'p',st:'doc',rl:'Great-grandfather',
+  f:{Baptised:'21 Dec 1879, Tralee RC',Died:'20 Dec 1960',Home:'Kerries East → Rathscannel, Killahan → back to The Kerries (1920)',Spouse:'Ellen Anne Slattery, m. 29 Feb 1906, Abbeydorney'},
+  facts:['1911 census, 3 Rathscannel: farmer, 31; wife Ellen; Mary 2; Michael 9 months','The 1906 marriage entry names his father as “Denis”, a clerical error for William','Sept 1920: “James Barrett, The Kerries (who has acquired his father’s farm)” auctions his 76-acre Rathscannel holding'],
+  sib:['Nellie, b. ~1882','Tim, b. ~1883 (draper)','John, b. ~1886','May / Mary, b. ~1887','Tom, b. ~1889','Maggie, b. ~1894','Five more died young (12 born, 7 living in 1911)'],src:['Tralee RC baptism (KY-RC-BA-488156)','Marriage 1906','Census 1901 & 1911','Kyrie Eleison crypt']},
+ {id:'ellen',n:'Ellen Anne Slattery',y:'1882 – 1962',gen:3,x:1.5,side:'p',st:'doc',rl:'Great-grandmother',
+  f:{Baptised:'11 Jun 1882, Abbeydorney RC (Knocknacaska)',Died:'24 Mar 1962',Parents:'Michael Slattery & Margaret Ferris',Spouse:'James Barrett'},
+  facts:['A twin: her sister Ann was baptised the same day; sponsors Patrick and Mary Walsh','v19 gave her home as “Knockraeska”; the baptism register reads Knocknacaska','Commemorated on the Kyrie Eleison crypt plaque, Abbeydorney','Her elder brother Fr Maurice Slattery SMA officiated at her son Michael’s wedding in 1947 (confirmed by his 1874 birth and baptism and a 1937 Australian obituary of Fr Thomas)'],
+  sib:['Patrick, b. 15 Apr 1871, d. July 1932; head of the Knocknacaska farm by 1911; wife Kate; children Margaret May, Michael Joseph (Michael Joe), Mary (m. 1943 Thomas J. Brosnan of Ballyroe House, son of James Brosnan and Mary Stack of Fahavane), Kathleen','Mary, bapt. 16 Nov 1870','Edmund, bapt. 19 Oct 1872','Fr Maurice SMA, b. 22 Sep 1874 (bapt. 24 Sep), ordained Cairo 1900; Irish Provincial 1913–18 and 1925–31; founded The African Missionary (1914); bought Dromantine, Co. Down (1926); Superior General 1937–47, moved the SMA headquarters to Rome; married Michael Barrett & Annie O’Connell in 1947; d. 11 May 1957 at Ballyroe House, Tralee, the home of his niece Mary Brosnan (née Slattery); buried Wilton, Cork','John, b. 22 Jul 1876 at Laccamore (indexed as “Johanna” in the baptism transcript)','Fr William, bapt. 8 Aug 1878 — parish priest of Albury, NSW','Cornelius, bapt. 27 Jul 1880','Ann (twin), bapt. 11 Jun 1882','Fr Thomas, bapt. 1 Jun 1884 — parish priest of Temora, NSW; d. June 1937','Denis, bapt. 15 Aug 1886','Michael L., bapt. 9 Jun 1889'],
+  dna:'Marian Forde, one of the Slattery sisters on 23andMe, lists Ferris among her family surnames. That matches Ellen Anne’s mother and all but confirms the link.',src:['Abbeydorney RC baptism 1882 (found 30 Sep 2026)','Marriage 1906','Census 1911','Kyrie Eleison crypt']},
+ {id:'daniel',n:'Daniel O’Connell',y:'b. ~1866–71',gen:3,x:9.5,side:'p',st:'doc',rl:'Great-grandfather',
+  f:{Home:'Granshagh, Ballinclogher (censuses); Cloghercannon on the children’s births 1906–17',Spouse:'Julia Hayes, m. 2 Mar 1905, Abbeydorney'},
+  facts:['1901 census: head, aged 30, unmarried farmer, living with four sisters and two servants; parents already dead','1911 census: aged 45, speaks Irish only; wife Julia 37; John 5, Bridget 4, Annie 1','Signed both returns himself','Seven children registered at Ballyhorgan, 1906–1919','His own civil birth not found: all nine Daniel Connell births indexed in Tralee and Listowel, 1864–73, were checked in Oct 2026'],
+  sib:['Mary, b. ~1873','Pat, b. ~1875','Lizzie, b. ~1878','Bride, b. ~1880'],src:['Census 1901 & 1911','Marriage 1905']},
+ {id:'julia',n:'Julia Hayes',y:'~1875 – 1957',gen:3,x:14.1,side:'p',st:'doc',rl:'Great-grandmother',
+  f:{Home:'Fabahane, Kilflynn → Cloghercannon',Died:'30 Apr 1957, Cloghercannon, aged 82',Parents:'Edward Hayes & Ann Stack',Spouse:'Daniel O’Connell'},facts:['Married 2 Mar 1905, Abbeydorney','1911 census: married 6 years, 3 children born, 3 living; seven children in all, 1906–1919','Death registered by her daughter Bridget McCarthy of Finuge, Lixnaw, present at the death; a farmer’s widow','No will or administration in the 1957–58 calendars'],
+  dna:'Lead: Joanne Dillon (0.62%) lists Hayes among her surnames, with all four grandparents born in Listowel.',src:['Marriage 1905','Census 1911','Civil births of her children, Ballyhorgan 1906–19','Civil death 1957 (Group ID 2209488)']},
+ {id:'cornelius',n:'Cornelius Mulvihill',y:'~1864 – 1932',gen:3,x:16.8,side:'m',st:'doc',rl:'Great-grandfather',
+  f:{Born:'Probably 3 Jun 1864, Aughrim, Newtownsandes (Glin district)',Died:'13 Oct 1932, Gortdromasillahy (widower, farmer)',Home:'Gortdromasillahy, Newtownsandes (Moyvane)',Parents:'Denis (Daniel) Mulvihill & Catherine (Hanrahan?)',Spouse:'Mary Healy, m. 3 Feb 1898, Listowel RC'},
+  facts:['1901 census, House 9: “Cornelius D.”, 30, farmer, with wife Mary, Danny (1), Mary Anne (0) and his widowed mother Catherine, 70','His mother Catherine died at Gortdromasillahy 24 Mar 1904, aged 78; he registered the death','That rules out the 1876 “Coilbee” birth (Daniel Mulvihill & Honora Maher) used in v22–v25','Stated ages vary: 30 (1901), 46 (1911), 62 (death 1932)','Death registered by his son Patrick'],src:['Census 1901 & 1911','Civil marriage 1898','Civil death of Catherine Mulvihill 1904 (Group ID 4692606)','Civil death 1932 (Group ID 1377406)','Civil birth 1864, Glin district (probable)']},
+ {id:'maryM',n:'Mary Healy',y:'~1876 – 1914?',gen:3,x:18.8,side:'m',st:'doc',rl:'Great-grandmother',
+  f:{Home:'Clountubrid, north Kerry',Parents:'Philip Healy & Mary Carmody',Spouse:'Cornelius Mulvihill'},facts:['Named as Philip’s mother on his 1906 baptism','Probably the Mary Mulvihill of “Newtown”, farmer’s wife, 40, who died at the Listowel district hospital on 17 Mar 1914 (family sources say 1915)','Cornelius was a widower by 1932'],src:['Civil marriage 1898','Moyvane RC baptism 1906','Census 1911']},
+ {id:'johnC',n:'John Coughlan',y:'bapt. 1858',gen:3,x:21,side:'m',st:'doc',rl:'Great-grandfather',
+  f:{Home:'Coolehane, Macroom',Baptised:'22 Jun 1858, Macroom RC (sponsors Cornelius Shea, Julia Creedon)',Parents:'James Coughlan (dead by 1908) & Margaret Mahony',Spouse:'Julia Corkery, m. 3 Mar 1908, Clondrohid RC'},
+  facts:['1911 census: farmer, 48; two live-in servants','1926 census: 87 statute acres; signed “John Coughlan, Coolehane”','The 1908 marriage was performed by Rev. Richard Coughlan CC, probably a relative','Ages vary (30 in 1901, 48 in 1911, 66 in 1926); the 1858 baptism fits 1926','Siblings: Johanna 1847 (m. Philip Twohig 1869), Ellen 1849, Timothy 1854, Jeremiah 1856, Michael 1860, Margaret 1864, James 1870'],src:['Civil marriage 1908 (No. 227)','Census 1911 & 1926','Marriage 1941']},
+ {id:'juliaC',n:'Julia Corkery',y:'1877 – 1958',gen:3,x:23,side:'m',st:'doc',rl:'Great-grandmother',
+  f:{Born:'29 Jun 1877 (civil), Mountcross; baptised Clondrohid 30 May 1877',Parents:'James Corkery & Catherine (née McSweeney)',Spouse:'John Coughlan'},
+  facts:['Civil birth: father James Corkery, Mountcross; mother Catherine Corkery, formerly McSwiney (once misread as McCurry); registered by her mother, 25 Aug 1877','Matches the 1908 marriage (father James, of Mountcross) and her age of 34 in 1911','v19 placed her in Ellen Corkery’s house at Clashmaguire in 1901. That family is a different one: their Julia was born 24 Nov 1875 to Daniel Corkery and Ellen (formerly Buckley?)','The 1908 witness Julia Buckley may hint at a cousin link between the two Corkery families','Died 24 Feb 1958 at Coolehane (anniversary notices, Irish Examiner 1961, 1964)'],src:['Civil birth 1877, Macroom (Group ID 10505175)','Marriage 1908','Census 1911','Hanna Maria’s birth 1913']},
+
+ {id:'williamB',n:'William Barrett',y:'1854 – 1920',gen:4,x:5.5,side:'p',st:'doc',rl:'2x great-grandfather',
+  f:{Born:'23 Apr 1854, Kerries East, Clogherbrien',Spouse:'Mary Slattery, m. ~1879'},
+  facts:['Youngest of ten children of James Barrett and Mary Walsh','Farmer at 3 Kerries East; signed the 1901 census himself','1911: married 32 years, 12 children born, 7 living; grandson Timothy (3) in the house','Foreman of the Tralee Quarter Sessions grand jury, April 1916','Died late May 1920; the Tralee Board of Guardians adjourned in his memory. His son James took over the Kerries farm'],
+  sib:['Mary, bapt. 1830','Robert, bapt. 18 Mar 1832: grocer and wine merchant, 26 Bridge St, Tralee; m. Margaret Sweeney; d. 6 Dec 1881; built the Kyrie Eleison crypt in memory of his daughter Ellen Anne (1868–1875)','John, bapt. 1834 (died young)','John, bapt. 1839','James Stephen, bapt. 1841','Bridget, bapt. 1844','Thomas, bapt. 1846','Denis, bapt. 1849','Timothy, bapt. 1852'],src:['Birth / baptism 1854','Census 1901 & 1911','Marriage record 1879']},
+ {id:'marySlat',n:'Mary “Maria” Slattery',y:'b. ~1855',gen:4,x:3.5,side:'p',st:'doc',rl:'2x great-grandmother',
+  f:{Born:'~1855, Rathscannel',Spouse:'William Barrett'},facts:['12 children born, 7 surviving, including an infant Robert who died 27 Jan 1885'],src:['Marriage record 1879','Census 1901 & 1911']},
+ {id:'michaelSlat',n:'Michael Slattery',y:'fl. 1870–1889',gen:4,x:1,side:'p',st:'doc',rl:'2x great-grandfather',
+  f:{Home:'Knocknacaska, Abbeydorney parish',Spouse:'Margaret Ferris'},facts:['Married Margaret Ferris, 2 Mar 1867, RC chapel of Ballyduff; farmer, of Castlehill; father Edmund Slattery, farmer','Probably the Michael baptised at Causeway, 6 Dec 1840, son of Edmund Slattery and Mary Rahilly','Twelve children, 1870–1889: nine sons and three daughters','1901: a widower of 63 at Knocknacaska with Patrick, John, Ellie (Ellen Anne) and Michael; 1911: aged 75, living with Patrick’s family','Three sons became priests: Maurice (SMA Superior General), William (Albury, NSW) and Thomas (Temora, NSW)','Brother Maurice Slattery of Rae House, Kilflynn (d. 8 Apr 1910, aged 67) exchanged godparent duties with him; also brother Patrick and sister Sr M. Angela'],dna:'The shared ancestor with the Slattery sisters (2nd cousins once removed).',src:['Civil marriage 1867, Listowel district (Group ID 3003272)','Abbeydorney RC baptisms 1870–89','Marriage 1906']},
+ {id:'slatW',n:'Margaret Ferris',y:'fl. 1870–1889',gen:4,x:2,side:'p',st:'doc',rl:'2x great-grandmother',facts:['Of Rattoo; daughter of Patrick Ferris, farmer (dead by 1867)','Probably the Margaret baptised at Causeway, 5 Mar 1848, daughter of Patrick Ferris and Margaret Burns of Rattoo','Died before 1901. Mother of twelve children; Honora Ferris (Mrs John O’Callaghan), probably her sister, sponsored Cornelius in 1880; William and Ellen Ferris sponsored the eldest, Mary (1870)'],dna:'Ferris appears in Marian Forde’s surname list on 23andMe.',src:['Abbeydorney RC baptisms 1870–89']},
+ {id:'johnJr',n:'John O’Connell Jr',y:'~1835 – pre-1901',gen:4,x:8.5,side:'p',st:'doc',rl:'2x great-grandfather',
+  f:{Home:'Parkmore → Garrybawn (1865–1883) → Granshagh',Spouse:'Catherine Neenan, m. 1 May 1862, Abbeydorney'},facts:['Sons baptised at Garrybawn: John 1865, Maurice 1869, Jeremiah 1871, Edward 1874, Michael 1883','Absent from the 1901 census, so dead by then'],src:['Marriage 1862','Abbeydorney baptisms 1865–1883']},
+ {id:'cathNeenan',n:'Catherine Neenan',y:'bapt. 1841',gen:4,x:10.5,side:'p',st:'doc',rl:'2x great-grandmother',f:{Baptised:'5 Dec 1841, Garrybawn, Abbeydorney',Parents:'Patrick Neenan & Bridget McCarthy',Home:'Garrybawn, Abbeydorney'},facts:['Married 1 May 1862, Abbeydorney RC','Brother Maurice, bapt. 1838','Sons baptised at Garrybawn: John 1865, Maurice 1869, Jeremiah 1871, Edward 1874, Michael 1883 (Daniel’s baptism not yet found)'],src:['Abbeydorney baptisms 1841, 1865–1883','Marriage 1862']},
+ {id:'edward',n:'Edmund (Edward) Hayes',y:'b. 1838',gen:4,x:13,side:'p',st:'doc',rl:'2x great-grandfather',
+  f:{Baptised:'1 Oct 1838, Abbeydorney RC (Knocknacaska)',Home:'Fabahane, Kilflynn',Parents:'Maurice Hayes & Mary Cantlon',Spouse:'Ann Stack, m. 14 Jan 1874, Abbeydorney'},
+  facts:['Baptism sponsors Richard Cantlon and Elizabeth Lane','Named Edward on his 1874 marriage and Edmond on Julia’s 1905 marriage; the same man','This settles v19’s date problem: he was a son of Maurice Sr and Mary Cantlon, not of the 1860 Maurice Hayse / Bridget Walsh marriage','1874 witnesses: Michael Stack and Thomas Shanahan','Fuller family members sponsored several Hayes children in Kilflynn in the 1850s–60s, which supports the tradition of a Fuller cousin link','Fullers also lived at Knocknacaska, his birthplace (William Fuller m. Julia Nolan 1861, witness Stephen Fuller), and witnessed Hayes (1847) and Stack (1855) marriages'],
+  sib:['Thomas, bapt. 20 Dec 1835','Mary, bapt. 1 Aug 1841','Maurice Jr (m. Bridget Walsh, 1860)'],src:['Abbeydorney RC baptism 1838 (found 30 Sep 2026)','Abbeydorney RC marriage 1874, p. 23']},
+ {id:'annStack',n:'Ann Stack',y:'bapt. 1841 · m. 1874',gen:4,x:15.2,side:'p',st:'doc',rl:'2x great-grandmother',f:{Home:'Fahavane, Kilflynn',Father:'John Stack',Mother:'Julia Buckley'},facts:['Baptised at Fahavane on 7 January 1841','Brothers Edmund (1837) and John (1844); Edmund still farmed at Fahavane in 1901, next door to William Fuller','Probably a first cousin of William Fuller, grandfather of Stephen Fuller of Ballyseedy, through Johanna Stack (Mrs John Fuller of Fahavane)'],src:['Abbeydorney baptism 1841','Marriage 1874','1901 census']},
+ {id:'danielM',n:'Daniel (Denis) Mulvihill',y:'~1830 – 1892',gen:4,x:16.3,side:'m',st:'doc',rl:'2x great-grandfather',f:{Home:'Aughrim / Gortdromasillahy, Newtownsandes',Died:'10 Nov 1892, Gortdromasillahy, aged 62',Spouse:'Catherine (Hanrahan?)'},facts:['Named “Daniel” as Cornelius’s father on the 1898 marriage','Probably the Denis Mulvihill whose son Cornelius was born at Aughrim, 3 Jun 1864, and baptised at Moyvane 5 Jun 1864, to Catherine Hanrahan; Denis and Daniel were often interchanged','Died at Gortdromasillahy 10 Nov 1892, a married farmer aged 62, of pneumonia; his son Cornelius was present and registered the death','Probably the Denis baptised at Aughrim, 1 Mar 1829 (Listowel RC), son of John Mulvihill and Johanna Stack'],src:['Civil marriage 1898','Civil death 1892 (Group ID 3857174)','Civil birth 1864 (probable)','Census 1901','Listowel RC baptism 1829 (probable)']},
+ {id:'danielW',n:'Catherine Mulvihill (Hanrahan?)',y:'~1826 – 1904',gen:4,x:17.3,side:'m',st:'doc',rl:'2x great-grandmother',chip:'Maiden name probable',f:{Died:'24 Mar 1904, Gortdromasillahy, aged 78'},facts:['Living with her son Cornelius in 1901, a widow aged 70','Her death was registered by “Con Mulvihill, son, present at death”','Maiden name Hanrahan from the 1864 Aughrim birth (probable)'],src:['Census 1901','Civil death 1904 (Group ID 4692606)']},
+ {id:'philipH',n:'Philip Healy',y:'bapt. 1828? · m. 1873',gen:4,x:18.3,side:'m',st:'doc',rl:'2x great-grandfather',f:{Home:'Clountubrid',Father:'Maurice Healy (dead by 1873)',Spouse:'Mary Carmody, m. 20 Feb 1873, Moyvane RC'},facts:['Farmer; named as Mary Healy’s father on the 1898 marriage','Civil marriage 1873: aged 38, bachelor; father Maurice Healy, deceased. The church index reads “Martin” in error','Probably the Philip Healy of Clountubrid baptised at Listowel, 5 Nov 1828, son of Maurice Healy and Elizabeth Geran'],src:['Moyvane RC marriage 1873','Civil marriage 1873 (Group ID 2800471)','Listowel RC baptism 1828 (KY-RC-BA-368675)','Civil marriage 1898']},
+ {id:'maryCarm',n:'Mary Carmody',y:'~1849 · m. 1873',gen:4,x:19.3,side:'m',st:'doc',rl:'2x great-grandmother',f:{Home:'Cuss, Newtownsandes',Father:'Michael Carmody, farmer'},facts:['Civil marriage 1873: aged 24, farmer’s daughter, of Cuss; father Michael Carmody. The church index’s “Michael Cus” means Michael of Cuss, not Cusack','Probably the daughter of Michael Carmody and Johanna Connor, who married at Duagh on 16 Feb 1847','Her own baptism (~1849) is not indexed'],src:['Moyvane RC marriage 1873','Civil marriage 1873 (Group ID 2800471)']},
+ {id:'jamesCough',n:'James Coughlan',y:'~1822 – 1895',gen:4,x:20.5,side:'m',st:'doc',rl:'2x great-grandfather',f:{Home:'Coolehane, Macroom',Married:'Margaret Mahoney, 12 Feb 1846, Clondrohid RC (witnesses Denis Mahoney, Timothy Reardon)',Baptism:'Two candidates, both possible: Clondrohid, 7 Sep 1822, son of James Coughlan & Julia Twomey; or Macroom, 13 Jun 1823, son of Jeremiah Coughlin & Jane Leary','Possible parents':'James Coughlan & Julia Twomey (Clondrohid), or Jeremiah Coghlan & Joanna Leary (m. Macroom 30 Jan 1817)'},facts:['Farmer; named (deceased) as John’s father on the 1908 marriage','Children baptised at Macroom: Johanna 1847, Ellen 1849 (sponsors Jeremiah and Mary Coughlan), Timothy 1854, Jeremiah 1856, John 1858, Michael 1860, Margaret 1864; James b. 1870 (civil)','Daughter Johanna m. Philip Twohig, Macroom, 2 Mar 1869, James a witness: the source of the Twohig granddaughter of 1895','Died 13 Jan 1895 at Coolehane, aged 73; a granddaughter named Twohig was present','No Coughlan at Coolyhane in Griffith’s (c. 1852); the family moved there later'],src:['Civil marriage 1908','Civil death 1895, Macroom','Macroom RC baptisms 1860, 1864','Civil birth 1864 (Margaret)','Macroom RC marriages 1817; baptisms 1823 (NLI images)']},
+ {id:'jamesCoughW',n:'Margaret Mahony',y:'~1825 – after 1901',gen:4,x:21.5,side:'m',st:'doc',rl:'2x great-grandmother',f:{Home:'Coolehane (Coolyhane), Macroom'},facts:['“Margaret Coughlan, formerly Mahony” on her daughter Margaret’s civil birth, Coolihane, 1864; she registered it, signing with her mark','Mother of Michael (bapt. 1860) and Margaret (bapt. 1864) in the Macroom RC register','Married James Coughlin, Clondrohid, 12 Feb 1846; witness Denis Mahoney probably her brother','1901 census: widow, “60” (really about 75), head of household at Coolyhane with her son John (30), a niece Mary Riordan (65) and two servants','Her parents not yet known: the marriage index names none'],src:['Civil birth 1864','Macroom RC baptisms','Census 1901']},
+ {id:'jamesCork',n:'James Corkery',y:'fl. 1877–1908',gen:4,x:22.5,side:'m',st:'doc',rl:'2x great-grandfather',f:{Home:'Mountcross, Clondrohid'},facts:['Farmer; father on Julia’s 1877 birth and 1908 marriage','Clondrohid RC baptism, 22 Nov 1870: son John of James Corkery and Kate Sweeney (sponsors John Cronin?, Mary Sweeney), probably the civil “Daniel”','Children baptised at Clondrohid: Patrick 1862, Mary 1864, Joan 1866, Ellen 1868, John/Daniel 1870, Mary 1875, Julia 30 May 1877, Catherine 1879','Sweeney godparents Honora (1868), Mary (1870) and Johanna (1879), probably Catherine’s sisters','Marriage about 1860–61 not found (the indexed “James Corkery & Catherine Buckly” of 1860 reads Timothy Corkery & Kate Buckley on the image)','Dead by 1901: his widow Catherine was very likely the head of House 8, Ardnacrushy, Clondrohid, in the 1901 census'],src:['Civil birth 1877','Civil marriage 1908']},
+ {id:'ellenCork',n:'Catherine McSweeney',y:'~1840 – after 1911',gen:4,x:23.5,side:'m',st:'doc',rl:'2x great-grandmother',facts:['“Catharine Corkery, formerly Sweeney” on her son Daniel’s birth, 22 Dec 1870, Mountcross; Julia’s 1877 entry reads “McSwiney” (once misread as McCurry)','1911: aged 72, living with her son Daniel at Ardnacrushy','Very likely the widow Catherine Corkery, 61, farmer, at Ardnacrushy in 1901, living with Daniel (28), Mary (24) and Julia (22)','Replaces Ellen Corkery of Clashmaguire, who belongs to a different Corkery family','Mother of eight children baptised at Clondrohid, 1862–1879; Sweeney godmothers Honora, Mary and Johanna probably her sisters','Own baptism not yet fixed. Candidates: Clondrohid 1834 (Daniel Sweeny & Johanna Reen), Clondrohid 1836 (Patrick Sweeney & Mary Buckley), Ballyvourney 1 Jan 1840 (Michael Sweeney & Judith Creed) — the last slightly favoured'],src:['Civil birth 1870 (Daniel)','Civil birth 1877 (Julia)','Census 1901, 1911']},
+
+ {id:'jamesB5',n:'James Barrett',y:'~1795/1810 – pre-1901',gen:5,x:5,side:'p',st:'doc',rl:'3x great-grandfather',
+  f:{Home:'Kerries, Clogherbrien',Spouse:'Mary Walsh, m. 19 Feb 1828, Tralee RC'},facts:['Married 19 Feb 1828 at Tralee; witnesses Maurice O’Collins and Robert Barrett','Parents unknown; possibly Robert Barrett and Johanna Savage of Bawnbee (now Bawnboy), in Clogherbrien parish like Kerries (hypothesis: first son named Robert)','Ten children baptised at Tralee RC, 1830–1854','Tithe Applotment Books 1824: 14 acres at Clogherbrien','Griffith’s Valuation 1852: nearly 150 acres — 65 acres with house and offices at Kerries East (from Catherine Day) and 80 acres at Kerries West (from Rev. Anthony Denny); Walsh neighbours','1852: Barretts (Robert senior and junior, Thomas, John) held most of neighbouring Bawnboy, with a Thomas Savage among their tenants','A Robert Barrett was godfather to three of his children (1834, 1839, 1844); Thomas Barrett of Bawnbee also married a Walsh (Honora), so James and Thomas were probably brothers'],src:['Tralee RC marriage 1828','Tralee RC baptisms 1830–54','Tithe Books 1824','Griffith’s Valuation 1852, Clogherbrien pp. 103–105']},
+ {id:'maryWalsh',n:'Mary Walsh',y:'~1805 – 1903',gen:5,x:6,side:'p',st:'doc',rl:'3x great-grandmother',f:{Home:'Kerries (on her 1828 marriage)',Spouse:'James Barrett, m. 19 Feb 1828'},facts:['Recorded as Mary Walsh of Kerries at her marriage, Tralee RC, 19 Feb 1828','1901 census: widow aged 96 (possibly overstated) in her son William’s house; Irish and English speaker, “retired farmer”','Died at The Kerries, February 1903, aged 96, of senile decay; her son William was present and registered the death','Parents not found; Andrew Walsh and Catherine Roche of Kerries (1803) are possible; Honora Walsh, wife of Thomas Barrett of Bawnbee, may have been her sister'],src:['Census 1901','Civil death 1903 (Group ID 4602966)']},
+ {id:'edmundSlat',n:'Edmund Slattery & Mary Rahilly',y:'fl. 1840–1867',gen:5,x:0,side:'p',st:'doc',rl:'3x great-grandparents',f:{Home:'Causeway'},facts:['Edmund, farmer, named as Michael Slattery’s father on the 1867 marriage','Sons baptised at Causeway: Michael, 6 Dec 1840 (sponsors Patrick Slattery, Ellen Rahilly) and Patrick, 30 Mar 1842 (sponsors Michael and Ann Rahely)','Michael and Patrick were both chief mourners of their brother Maurice Slattery of Rae House (d. 1910)','Mary: probably baptised at Causeway 27 Feb 1816, daughter of Daniel Rahilly and Ann Dalton; her son Patrick’s 1842 godfather Michael Rahilly was probably her brother (b. 1813)','Edmund: two candidates, Causeway 1817 (John Slattery & Catherine Hanrahan; likelier on age) or 1822 (Daniel Slattery & Honora Lynch)'],src:['Civil marriage 1867','Causeway RC baptisms 1840, 1842']},
+ {id:'patFerris',n:'Patrick Ferris',y:'m. 1830 · d. before 1867',gen:5,x:1,side:'p',st:'doc',rl:'3x great-grandfather',f:{Home:'Rattoo',Spouse:'Margaret Burns of Rattoo, m. 28 Mar 1830, Causeway RC'},facts:['Farmer, deceased by 1867; named as Margaret Ferris’s father on her marriage','Children baptised at Causeway: William 1832, Mary 1836, Ellen 1838, Patrick 1840, Margaret 1848','William and Ellen were godparents to Margaret’s first child in 1870','Probably baptised at Causeway 12 Mar 1810 (twin of Maurice), son of John Ferris and Mary Pierce, who were living at Rattoo from 1812; a John Ferris was godfather to his son Patrick in 1840'],src:['Causeway RC marriage 1830 and baptisms','Civil marriage 1867']},
+ {id:'margBurns',n:'Margaret Burns',y:'m. 1830',gen:5,x:2,side:'p',st:'doc',rl:'3x great-grandmother',f:{Home:'Rattoo, Causeway parish',Spouse:'Patrick Ferris, m. 28 Mar 1830, Causeway RC'},facts:['Of Rattoo when she married Patrick Ferris at Causeway, 28 March 1830 (witness Patrick Burns)','Mother of William (1832), Mary (1836), Ellen (1838), Patrick (1840) and probably Margaret (1848) Ferris, all baptised at Rattoo'],src:['Causeway RC marriage 1830','Causeway RC baptisms 1832–48']},
+ {id:'timothy',n:'Timothy Slattery',y:'Dates unknown',gen:5,x:3,side:'p',st:'partial',rl:'3x great-grandfather',f:{Spouse:'Ellen Costello'},facts:['Named as Mary Slattery’s father in earlier notes on the ~1879 marriage record','Not carried in the v19 history, so worth rechecking'],src:['Marriage record ~1879 (earlier notes)']},
+ {id:'ellenCost',n:'Ellen Costello',y:'Dates unknown',gen:5,x:4,side:'p',st:'partial',rl:'3x great-grandmother',facts:['Named as Mary Slattery’s mother in earlier notes'],src:['Marriage record ~1879 (earlier notes)']},
+ {id:'johnSr',n:'John O’Connell Sr',y:'b. 1811',gen:5,x:8,side:'p',st:'doc',rl:'3x great-grandfather',f:{Born:'12 Jun 1811, Ahabeg',Home:'Ahabeg → Parkmore, Kiltomy',Spouse:'Catherine King (m. ~1830–31)'},facts:['Lixnaw RC baptism KY-RC-BA-380593','Tithe Books 1825: “Patk & Jno Connell” at Gorlanear','Children baptised at Parkmore (Lixnaw RC): Maurice, 24 Jun 1832 (sponsor Mary Stack); Mary, 12 Nov 1837 (sponsors John Stack, Bridget Broder); also John Jr (~1835)'],src:['Lixnaw RC baptism 1811','Marriage 1862']},
+ {id:'cathKing',n:'Catherine King',y:'bapt. 1813?',gen:5,x:9,side:'p',st:'doc',rl:'3x great-grandmother',facts:['Named on the 1862 marriage record','Possibly the Catherine King of Tullacrimeen baptised at Lixnaw, 19 Nov 1813, daughter of John King and Catherine Flynn — the only one in the Lixnaw register in those years. Unproven','Her 1813 godmother was Johanna Broder; a Bridget Broder stood for her daughter Mary in 1837 — slight support','Her marriage to John O’Connell (~1830–31) is not in the Lixnaw index'],src:['Marriage 1862','Lixnaw RC baptism 1813 (possible)']},
+ {id:'patNeenan',n:'Patrick Neenan',y:'b. ~1810',gen:5,x:10,side:'p',st:'doc',rl:'3x great-grandfather',f:{Home:'Garrybawn'},facts:['Named on the 1862 marriage record','His own marriage (Abbeydorney, 1830s) is the top “easy search”'],src:['Marriage 1862']},
+ {id:'bridgetMc',n:'Bridget McCarthy',y:'b. ~1815',gen:5,x:11,side:'p',st:'doc',rl:'3x great-grandmother',facts:['Named on the 1862 marriage record'],src:['Marriage 1862']},
+ {id:'johnStack',n:'John Stack',y:'fl. 1837–1874',gen:5,x:14.7,side:'p',st:'doc',rl:'3x great-grandfather',f:{Home:'Fahavane, Kilflynn',Wife:'Julia Buckley'},facts:['Griffith’s Valuation 1852: 54 acres with house and offices at Fahavane (from Stephen C. Sandes), next to Edmond Stack (44 acres) and John Fuller (83 acres)','Named as Ann Stack’s father on the 1874 marriage','Children baptised at Fahavane: Edmund 1837, Ann 1841, John 1844','A Johanna Stack, wife of John Fuller, lived at Fahavane in the same years and was probably his sister, which would make Stephen Fuller a third cousin of Annie O’Connell'],src:['Marriage 1874','Abbeydorney baptisms 1837–1844']},
+ {id:'juliaBuckley',n:'Julia Buckley',y:'fl. 1837–1844',gen:5,x:15.7,side:'p',st:'doc',rl:'3x great-grandmother',f:{Home:'Fahavane, Kilflynn',Spouse:'John Stack'},facts:['Mother of Edmund (bapt. 27 Mar 1837), Ann (bapt. 7 Jan 1841) and John (bapt. 6 May 1844) Stack, all at Fahavane','A Laurence Buckley was godfather to Ann in 1841, probably a relative','Her marriage to John Stack was probably before 1835, when the Abbeydorney register begins'],src:['Abbeydorney RC baptisms 1837, 1841, 1844']},
+ {id:'johnMulv',n:'John Mulvihill',y:'fl. 1829',gen:5,x:16.7,side:'m',st:'partial',rl:'3x great-grandfather',chip:'Probable',f:{Home:'Aughrim, Newtownsandes',Spouse:'Johanna Stack'},facts:['Father on the 1 Mar 1829 Aughrim baptism of Denis Mulvihill (sponsors Thomas Stack, Johanna Grady)','Also father of Patrick Mulvihill of Newtown, bapt. 25 Nov 1827 (sponsors Dermot and Mary Mulvihill)','Denis’s age at death (62 in 1892) fits this baptism'],src:['Listowel RC baptism 1829 (KY-RC-BA-368778)']},
+ {id:'johannaStackM',n:'Johanna Stack',y:'fl. 1829',gen:5,x:17.7,side:'m',st:'partial',rl:'3x great-grandmother',chip:'Probable',facts:['Mother on the 1829 Aughrim baptism of Denis Mulvihill'],src:['Listowel RC baptism 1829']},
+ {id:'mauriceHealy',n:'Maurice Healy',y:'d. before 1873',gen:5,x:18.7,side:'m',st:'doc',rl:'3x great-grandfather',f:{Home:'Clountubrid',Spouse:'Elizabeth Geran'},facts:['Named (deceased) as Philip Healy’s father on the 1873 civil marriage; a Maurice Healy was a witness','Children baptised at Clountubrid (Listowel RC): Christina 1824, Philip 1828, Edmund 1831','Replaces “Martin Healy”, a church-index error'],src:['Civil marriage 1873','Listowel RC baptisms 1824–31']},
+ {id:'elizGeran',n:'Elizabeth Geran',y:'fl. 1824–1831',gen:5,x:19.7,side:'m',st:'partial',rl:'3x great-grandmother',chip:'Probable',f:{Home:'Clountubrid'},facts:['Mother on the Clountubrid baptisms of Christina (1824), Philip (1828) and Edmund (1831) Healy','Geran is a form of Guerin'],src:['Listowel RC baptisms 1824–31']},
+ {id:'michaelCarm',n:'Michael Carmody',y:'bapt. 1819? · alive 1873',gen:5,x:20.7,side:'m',st:'doc',rl:'3x great-grandfather',f:{Home:'Cuss, Newtownsandes',Spouse:'Johanna Connor, m. 16 Feb 1847, Duagh RC (probable)'},facts:['Farmer, named as Mary Carmody’s father on the 1873 civil marriage','Of the two Michael Carmodys at Cuss, the other married Honora Dineen only in 1854 and belonged to the Edmund Carmody–Honora Mulvihill family; this Michael married Joanna Connor in 1847, fitting Mary’s birth ~1849','Children with Johanna Connor baptised at Cuss: Bridget 1857, John 1861','Very probably the Michael baptised at Cuss, 24 Jan 1819, son of Michael Carmody and Joanna Barrett'],src:['Civil marriage 1873','Duagh RC marriage 1847','Moyvane RC baptisms 1857, 1861','Listowel RC baptism 1819 (KY-RC-BA-365698)']},
+ {id:'johannaConnor',n:'Johanna Connor',y:'m. 1847',gen:5,x:21.7,side:'m',st:'partial',rl:'3x great-grandmother',chip:'Probable',f:{Spouse:'Michael Carmody, m. 16 Feb 1847, Duagh RC'},facts:['Probably Mary Carmody’s mother: the only Michael Carmody of Cuss married in time for a daughter born ~1849','Mother of Bridget (1857) and John (1861) Carmody, both baptised at Cuss'],src:['Duagh RC marriage 1847','Moyvane RC baptisms 1857, 1861']},
+ {id:'michaelCarmSr',n:'Michael Carmody',y:'fl. 1812–1819',gen:6,x:20.7,side:'m',st:'partial',rl:'4x great-grandfather',chip:'Probable',f:{Home:'Cuss, Newtownsandes',Spouse:'Joanna Barrett'},facts:['Children baptised at Cuss (Listowel RC): John 1812, Catherine 1817, Michael 1819','Probably the grandfather of Mary Carmody (identified by elimination)'],src:['Listowel RC baptisms 1812–19']},
+ {id:'joannaBarrett',n:'Joanna Barrett',y:'fl. 1812–1819',gen:6,x:21.7,side:'m',st:'partial',rl:'4x great-grandmother',chip:'Probable',f:{Home:'Cuss, Newtownsandes',Spouse:'Michael Carmody'},facts:['Mother on the Cuss baptisms of John (1812), Catherine (1817) and Michael (1819) Carmody','A Moyvane Barrett family, with no known link to the Barretts of Kerries'],src:['Listowel RC baptisms 1812–19']},
+ {id:'patConnell',n:'Patrick Connell',y:'~1780 – pre-1852',gen:6,x:7.5,side:'p',st:'doc',rl:'4x great-grandfather',f:{Home:'Ahabeg, Kiltomy'},facts:['Father on the 1811 Lixnaw baptism','Tithe Books 1825, Gorlanear','An 1841 O’Connell tomb at Kiltomy (No. 63) may be his'],src:['Lixnaw RC baptism 1811','Tithe Books 1825']},
+ {id:'johanna',n:'Johanna Kelliher',y:'b. ~1785',gen:6,x:8.5,side:'p',st:'doc',rl:'4x great-grandmother',facts:['Mother on the 1811 Lixnaw baptism'],src:['Lixnaw RC baptism 1811']},
+ {id:'mauriceSr',n:'Maurice Hayes',y:'fl. 1830s–1860',gen:5,x:12.5,side:'p',st:'doc',rl:'3x great-grandfather',f:{Home:'Knocknacaska, Kilflynn',Spouse:'Mary Cantlon'},facts:['Father of Thomas (1835), Edmund (1838) and Mary (1841), and of Maurice Jr, who married Bridget Walsh in 1860'],src:['Abbeydorney RC baptisms 1835–41','Marriage 1860']},
+ {id:'maryCant',n:'Mary Cantlon',y:'fl. 1830s–1860',gen:5,x:13.5,side:'p',st:'doc',rl:'3x great-grandmother',facts:['Mother on the 1835, 1838 and 1841 baptisms; sponsor at a Hayes baptism in 1860','A Cantillon family (Daniel Cantillon and Johanna Harty) was also at Knocknacaska'],src:['Abbeydorney RC baptisms','Marriage 1860']},
+ {id:'rahDalton',n:'Daniel Rahilly & Ann Dalton',y:'m. 1812',gen:6,x:0,side:'p',st:'partial',rl:'4x great-grandparents (Rahilly)',chip:'Probable',f:{Home:'Causeway'},facts:['Married at Causeway, 28 Jul 1812: Daniel Rahily and Nancy (Ann) Dalton, both of Causeway; witness John Loughnane','Parents of Mary Rahilly, baptised at Causeway 27 Feb 1816 (sponsors Thomas Mahony, Mary Dalton)','Other children at Causeway: Michael 1813, John 1821, Thomas 1824, Catherine 1827','Michael Rahilly was godfather to Mary’s son Patrick Slattery in 1842'],src:['Causeway RC marriage 1812','Causeway RC baptisms 1813–27']},
+ {id:'ferrisPierce',n:'John Ferris & Mary Pierce',y:'fl. 1807–1819',gen:6,x:1,side:'p',st:'partial',rl:'4x great-grandparents (Ferris)',chip:'Probable',f:{Home:'Ballyhorgan / Knuppoge → Rattoo (from 1812)'},facts:['Parents of Patrick Ferris, baptised at Causeway 12 Mar 1810 (twin of Maurice)','Children at Causeway: John 1807, Margaret 1808, Patrick and Maurice 1810, Margaret 1812, John 1816, Juliana 1819; Pierce family members often sponsors','At Rattoo, Patrick’s home at his 1830 marriage'],src:['Causeway RC baptisms 1807–19']},
+ {id:'kingFlynn',n:'John King & Catherine Flynn',y:'fl. 1811–1816',gen:6,x:9.5,side:'p',st:'partial',rl:'4x great-grandparents (King)',chip:'Possible',f:{Home:'Tullacrimeen / Lisereen, Lixnaw'},facts:['Parents of Catherine King of Tullacrimeen, baptised at Lixnaw 19 Nov 1813 (sponsors John Connor, Johanna Broder)','Other children: Dermot 1811, Eugene 1816','The only Catherine King in the Lixnaw register in those years; not yet proved to be Mrs John O’Connell'],src:['Lixnaw RC baptisms 1811–16']},
+
+ {id:'slatBro',n:'Brother of Ellen Anne',y:'Probably Patrick (d. 1932)',gen:3,x:0,side:'p',st:'dna',rl:'Great-grand-uncle',chip:'DNA-inferred',facts:['One of Michael Slattery and Margaret Ferris’s sons is the Slattery sisters’ grandfather','Maurice, William and Thomas were priests','Strongest candidate: Patrick Slattery of Laccamore (d. 1932), whose son Michael Joe was still at Laccamore in 1957'],dna:'Ask Leisha or Marian which one; their answer can now be checked against the baptisms.'},
+ {id:'slatSon',n:'Probably Michael Joe Slattery',y:'b. ~1910',gen:2,x:0,side:'p',st:'dna',rl:'1st cousin of Michael Barrett',chip:'DNA-inferred',facts:['Probably the father of Leisha, Marian and Carmel','Michael Joseph Slattery, aged 1 in the 1911 census at Knocknacaska, son of Patrick and Kate','“Michael Joe Slattery, Laccamore”, nephew of Fr Maurice, 1957'],dna:'His daughters list Slattery, O’Sullivan, McEllistrim and Power, with grandparents born around Ballyduff.'},
+ {id:'sisters',n:'The Slattery sisters',y:'',gen:1,x:0,side:'p',st:'dna',rl:'2nd cousins, once removed',tall:true,
+  list:[['Leisha Heffernan','2.67%'],['Marian Forde','2.07%'],['Carmel Keeling','1.19%']],
+  facts:['Leisha Heffernan (née Slattery): 2.67%, about 199 cM','Marian Forde: 2.07%, about 154 cM','Carmel Keeling: 1.19%, about 89 cM; grandparents born Ballyduff','Full sisters (about 50% shared with each other); Leisha’s children and Marian’s son have also tested'],
+  dna:'Predicted 2nd cousins once removed, so in your father’s generation, as his 2nd cousins.'},
+ {id:'meghan',n:'Mulvihill DNA cluster',y:'',gen:0,x:16.1,side:'m',st:'dna',rl:'Possibly 2nd cousins',tall:true,
+  list:[['meghan mulvihill','2.57%'],['Dan Kearney','1.09%'],['Kathleen Gutierrez','0.88%']],
+  facts:['meghan mulvihill: 2.57%, about 191 cM; father’s parents both born Kerry, mother’s parents Chicago','Dan Kearney and Kathleen Gutierrez (same family): surnames Kearney, Foley, Mulvihill; grandparents born Moyvane and Ballylongford','Also in this group: Brian Healy, Elizabeth Walsh (Listowel, Ballyduff), Orla O’Mahony, Aisling Mulvihill'],
+  dna:'191 cM is typical of a 2nd cousin. A grandchild of one of Philip’s Chicago brothers (Danny or Bill, both married to Kerry-born wives) would fit meghan exactly. The Kearney surname fits Philip’s sister Catherine, who married a Kearney — and the Southern Star (1951) called her son Con Kearney, the Cork goalkeeper, Philip’s nephew. Brian Healy and Elizabeth Walsh may be Mary Healy’s own family.'},
+ {id:'macroom',n:'Macroom DNA cluster',y:'',gen:0,x:24.2,side:'m',st:'dna',rl:'3rd cousins (estimated)',tall:true,
+  list:[['Charlie Leahy','1.36%'],['Catherine Johnson','1.24%'],['Aisling Burke','1.14%']],
+  facts:['Charlie Leahy: grandparents born Cork, Macroom, Brosna, Castleisland','Catherine Johnson: Collins, Condon, Twohig; Ahiohill, Sneem, Rerrin','Also: John Foley, Sean Maher and many US matches who share with them'],
+  dna:'These matches share with each other but not with the Mulvihill or Slattery groups. The Macroom birthplaces fit the Coughlan and Corkery families of Coolehane and Clondrohid.'}
+];
+
+const F=[
+ [['timothy','ellenCost'],['marySlat'],'prob'],
+ [['rahDalton'],['edmundSlat'],'prob'],
+ [['ferrisPierce'],['patFerris'],'prob'],
+ [['kingFlynn'],['cathKing'],'prob'],
+ [['edmundSlat'],['michaelSlat'],''],
+ [['patFerris','margBurns'],['slatW'],''],
+ [['jamesB5','maryWalsh'],['williamB'],''],
+ [['marySlat','williamB'],['jamesB3'],''],
+ [['michaelSlat','slatW'],['slatBro','ellen'],''],
+ [['ellen','jamesB3'],['michaelB'],''],
+ [['patConnell','johanna'],['johnSr'],''],
+ [['johnSr','cathKing'],['johnJr'],''],
+ [['patNeenan','bridgetMc'],['cathNeenan'],''],
+ [['johnJr','cathNeenan'],['daniel'],''],
+ [['mauriceSr','maryCant'],['edward'],''],
+ [['johnStack','juliaBuckley'],['annStack'],''],
+ [['edward','annStack'],['julia'],''],
+ [['daniel','julia'],['annie'],''],
+ [['michaelB','annie'],['brendan'],''],
+ [['danielM','danielW'],['cornelius'],''],
+ [['johnMulv','johannaStackM'],['danielM'],'prob'],
+ [['mauriceHealy','elizGeran'],['philipH'],'prob'],
+ [['michaelCarm','johannaConnor'],['maryCarm'],'prob'],
+ [['michaelCarmSr','joannaBarrett'],['michaelCarm'],'prob'],
+ [['philipH','maryCarm'],['maryM'],''],
+ [['jamesCough','jamesCoughW'],['johnC'],''],
+ [['jamesCork','ellenCork'],['juliaC'],''],
+ [['cornelius','maryM'],['mulv'],''],
+ [['johnC','juliaC'],['josephine'],''],
+ [['mulv','josephine'],['carmel'],''],
+ [['brendan','carmel'],['emma','robert'],''],
+ [['slatBro'],['slatSon'],'dna'],
+ [['slatSon'],['sisters'],'dna'],
+];
+
+const CLUSTERS=[
+ {t:'Slattery sisters',m:'Placed on the tree · paternal · top match 2.67%',hl:['sisters','slatSon','slatBro','michaelSlat','ellen'],
+  li:['Leisha Heffernan (née Slattery), Marian Forde, Carmel Keeling','Via one of Ellen Anne’s brothers; Marian lists Ferris, the name of Ellen Anne’s mother']},
+ {t:'Mulvihill · Moyvane',m:'Placed on the tree · maternal · top match 2.57%',hl:['meghan','cornelius','maryM','mulv'],
+  li:['meghan mulvihill: likely a grandchild of one of Philip’s Chicago brothers (2nd cousin)','Dan Kearney and Kathleen Gutierrez: the Kearney name fits Philip’s sister Catherine Kearney','Brian Healy, Elizabeth Walsh, Orla O’Mahony, Aisling Mulvihill (the Healy name also fits Mary Healy)']},
+ {t:'Cork · Macroom',m:'Placed on the tree · maternal (Coughlan / Corkery) · 1.1–1.4%',hl:['macroom','johnC','juliaC','jamesCork','ellenCork','jamesCough'],
+  li:['Charlie Leahy, Catherine Johnson, John Foley, Aisling Burke, Sean Maher','Grandparents from Macroom, Ahiohill, Rerrin, Castleisland','Fits the Coughlans of Coolehane and the Corkerys of Clondrohid']},
+ {t:'Sandra Dalka-Prysby group',m:'Probably O’Connell side · your strongest match, 3.01% (~224 cM)',hl:['daniel','julia','johnJr','cathNeenan','edward','annStack'],
+  li:['Sandra Dalka-Prysby (Michigan; father’s parents born Ireland), Charleen hunt, Grace McCarney, John Polidan','Conor O’Rourke: grandparents born Tralee, Duagh, Kilcummin; family in Lixnaw','John & Danny Byrnes: Shanahan, Slattery, Byrnes, Riordan. A Thomas Shanahan witnessed the 1874 Hayes–Stack wedding at Fabahane','224 cM suggests shared great-grandparents. The Barrett–Slattery, Mulvihill–Healy and Coughlan–Corkery couples are unlikely (no overlap with those clusters), which points to Daniel O’Connell and Julia Hayes of Granshagh','Highlighted as a hypothesis only']},
+ {t:'Listowel · Hayes lead',m:'Not placed · 0.3–1.4%',hl:['julia','edward','annStack'],
+  li:['Joanne Dillon: Hayes and Savage; all grandparents born Listowel','Alice Novotny: Lehane, O’Connell (Glin)','Brian Seek, Elaine Noonan (Lisselton, Finuge)']},
+ {t:'Abbeydorney',m:'Not placed · small matches (0.3–0.7%)',hl:['ellen','jamesB3','daniel','julia','cathNeenan'],
+  li:['Mike McKenna: three grandparents born Abbeydorney, one Lixnaw','Edward Glavin (Abbeydorney, Kilmoyley), Liam Hickey, Dennis Carmody (Ardfert)','Several of your lines married at Abbeydorney']},
+];
+
+// Surname lines, oldest first, ending at the ancestor who joins the main tree
+const LINES=[
+ {s:'Barrett',side:'p',home:'The Kerries, Clogherbrien, Tralee',ids:['jamesB5','williamB','jamesB3','michaelB','brendan']},
+ {s:'Slattery',side:'p',home:'Causeway and Knocknacaska, Abbeydorney',ids:['rahDalton','edmundSlat','michaelSlat','ellen']},
+ {s:'Ferris',side:'p',home:'Rattoo, Causeway',ids:['ferrisPierce','patFerris','slatW']},
+ {s:'O’Connell',side:'p',home:'Ahabeg, Garrybawn and Granshagh',ids:['patConnell','johnSr','johnJr','daniel','annie']},
+ {s:'Neenan',side:'p',home:'Garrybawn, Abbeydorney',ids:['patNeenan','cathNeenan']},
+ {s:'Hayes',side:'p',home:'Knocknacaska and Fabahane, Kilflynn',ids:['mauriceSr','edward','julia']},
+ {s:'Stack',side:'p',home:'Fahavane, Kilflynn',ids:['johnStack','annStack']},
+ {s:'Mulvihill',side:'m',home:'Aughrim and Gortdromasillahy, Moyvane',ids:['johnMulv','danielM','cornelius','mulv','carmel']},
+ {s:'Healy',side:'m',home:'Clountubrid, north Kerry',ids:['mauriceHealy','philipH','maryM']},
+ {s:'Carmody',side:'m',home:'Cuss, Newtownsandes',ids:['michaelCarmSr','michaelCarm','maryCarm']},
+ {s:'Coughlan',side:'m',home:'Coolehane, Macroom, Co. Cork',ids:['jamesCough','johnC','josephine']},
+ {s:'Corkery',side:'m',home:'Mountcross, Clondrohid, Co. Cork',ids:['jamesCork','juliaC']},
+];
+const GL=['You','Parents','Grandparents','Great-grandparents','2x great-grandparents','3x great-grandparents','4x great-grandparents'];
+
+const byId=Object.fromEntries(P.map(p=>[p.id,p]));
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ini=n=>n.replace(/[()“”]/g,'').split(/\s+/).filter(w=>/^[A-Z]/.test(w)).slice(0,2).map(w=>w[0]).join('')||'?';
+const avc=p=>p.st==='you'?'you':p.st==='dna'?'dna':p.side;
+const avatar=p=>`<span class="av ${avc(p)}">${p.list?'DNA':ini(p.n)}</span>`;
+const uniq=a=>[...new Set(a)];
+const SPOUSE={robert:['bhagya'],bhagya:['robert']};
+const parentsOf=id=>uniq(F.filter(f=>f[1].includes(id)).flatMap(f=>f[0]));
+const childrenOf=id=>uniq(F.filter(f=>f[0].includes(id)).flatMap(f=>f[1]));
+const spousesOf=id=>uniq([...(SPOUSE[id]||[]),...F.filter(f=>f[0].includes(id)).flatMap(f=>f[0]).filter(x=>x!==id)]);
+const sibsOf=id=>uniq(F.filter(f=>f[1].includes(id)).flatMap(f=>f[1]).filter(x=>x!==id));
+
+/* ---------- tree ---------- */
+const world=$('#world'), svg=$('#links'), stage=$('#stage');
+const px=p=>MX+p.x*U, top_=p=>MY+(6-p.gen)*ROW, hgt=p=>p.tall?112:CH;
+GL.forEach((g,i)=>{const d=document.createElement('div');d.className='genlabel';d.style.left=(MX-CW/2-135)+'px';d.style.top=(MY+(6-i)*ROW+28)+'px';d.textContent=g;world.appendChild(d)});
+[['p','Paternal side',MX-CW/2,MY-54],['m','Maternal side',MX+16.3*U-CW/2,MY+ROW-54]].forEach(([c,t,x,y])=>{const d=document.createElement('div');d.className='sidelabel '+c;d.style.left=x+'px';d.style.top=y+'px';d.textContent=t;world.appendChild(d)});
+for(const p of P){
+  const c=document.createElement('div');
+  c.className='card '+p.side+' '+(p.st==='doc'?'':p.st);
+  c.dataset.id=p.id;c.tabIndex=0;c.setAttribute('role','button');c.setAttribute('aria-label',p.n+', '+p.rl);
+  c.style.left=(px(p)-CW/2)+'px';c.style.top=top_(p)+'px';
+  if(p.tall)c.style.minHeight='112px';
+  c.innerHTML=`<div class="av ${avc(p)}">${p.list?'DNA':ini(p.n)}</div><div class="tx"><div class="nm">${p.n}</div>${p.y?`<div class="yr">${p.y}</div>`:''}<div class="rl">${p.rl}</div>${p.list?`<div class="list">${p.list.map(([a,b])=>`<div><b>${a}</b><span>${b}</span></div>`).join('')}</div>`:''}${p.chip?`<span class="tag">${p.chip}</span>`:''}</div>`;
+  world.appendChild(c);
+}
+let paths='';
+const seg=(d,cls)=>paths+=`<path class="${cls}" d="${d}"/>`;
+F.forEach(([par,ch,cls])=>{
+  const ps=par.map(i=>byId[i]), cs=ch.map(i=>byId[i]);
+  const barY=Math.max(...ps.map(p=>top_(p)+hgt(p)))+20;
+  ps.forEach(p=>seg(`M${px(p)} ${top_(p)+hgt(p)}V${barY}`,''));
+  if(ps.length>1)seg(`M${px(ps[0])} ${barY}H${px(ps[1])}`,'');
+  const mid=ps.reduce((a,p)=>a+px(p),0)/ps.length, cy=Math.min(...cs.map(top_))-22;
+  cs.forEach(c=>seg(`M${mid} ${barY}V${cy}H${px(c)}V${top_(c)}`,cls||(c.st==='dna'?'dna':'')));
+});
+{const a=byId.cornelius,b=byId.meghan;seg(`M${px(a)-CW/2} ${top_(a)+CH/2}H${px(b)}V${top_(b)}`,'dna');
+ const c=byId.juliaC,d=byId.macroom;seg(`M${px(c)+CW/2} ${top_(c)+CH/2}H${px(d)}V${top_(d)}`,'dna');
+ const r=byId.robert,w=byId.bhagya;seg(`M${px(r)+CW/2} ${top_(r)+CH/2}H${px(w)-CW/2}`,'');}
+svg.innerHTML=paths;
+const W=MX+25*U+CW, H=MY+7*ROW+60;
+svg.setAttribute('width',W);svg.setAttribute('height',H);world.style.width=W+'px';world.style.height=H+'px';
+
+let s=1,tx=0,ty=0;
+const apply=()=>world.style.transform=`translate(${tx}px,${ty}px) scale(${s})`;
+const clampS=v=>Math.min(1.6,Math.max(.15,v));
+function zoomAt(f,cx,cy){const ns=clampS(s*f);tx=cx-(cx-tx)*ns/s;ty=cy-(cy-ty)*ns/s;s=ns;apply()}
+function fitBox(x0,y0,x1,y1,maxS=1.1){const r=stage.getBoundingClientRect();if(!r.width)return;const pad=24;
+  s=clampS(Math.min((r.width-pad*2)/(x1-x0),(r.height-pad*2)/(y1-y0),maxS));
+  tx=(r.width-(x1-x0)*s)/2-x0*s;ty=(r.height-(y1-y0)*s)/2-y0*s;apply()}
+const fitAll=()=>fitBox(MX-U/2-120,MY-70,MX+24.2*U+CW/2+10,MY+7*ROW);
+function fitIds(ids,maxS){const ps=ids.map(i=>byId[i]);fitBox(Math.min(...ps.map(p=>px(p)-CW/2))-20,Math.min(...ps.map(top_))-50,Math.max(...ps.map(p=>px(p)+CW/2))+20,Math.max(...ps.map(p=>top_(p)+hgt(p)))+20,maxS)}
+const VIEWS={you:['robert','brendan','carmel','michaelB','annie','mulv','josephine'],
+  pat:['robert','sisters','patConnell','mauriceSr','michaelSlat','annStack','annie'],
+  mat:['robert','carmel','mulv','josephine','danielM','ellenCork','mauriceHealy','michaelCarmSr','joannaBarrett','meghan','macroom']};
+const fit=k=>k==='all'?fitAll():fitIds(VIEWS[k],1);
+const startView=()=>innerWidth<760?fitIds(['emma','robert','bhagya','brendan'].slice(0,innerWidth<500?3:4),.85):fitAll();
+
+const ptrs=new Map();let moved=0,pinch=null;
+stage.addEventListener('pointerdown',e=>{if(e.button!==0&&e.pointerType==='mouse')return;stage.setPointerCapture(e.pointerId);ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});moved=0;
+  if(ptrs.size===2){const[a,b]=[...ptrs.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y)}}hideHint()});
+stage.addEventListener('pointermove',e=>{if(!ptrs.has(e.pointerId))return;const p=ptrs.get(e.pointerId),dx=e.clientX-p.x,dy=e.clientY-p.y;
+  ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(ptrs.size===1){tx+=dx;ty+=dy;moved+=Math.abs(dx)+Math.abs(dy);apply()}
+  else if(ptrs.size===2&&pinch){const[a,b]=[...ptrs.values()],d=Math.hypot(a.x-b.x,a.y-b.y),r=stage.getBoundingClientRect();
+    zoomAt(d/pinch.d,(a.x+b.x)/2-r.left,(a.y+b.y)/2-r.top);pinch.d=d;moved+=10}});
+const up=e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null};
+stage.addEventListener('pointerup',e=>{const tap=moved<6&&ptrs.size===1;up(e);
+  if(tap){const el=document.elementFromPoint(e.clientX,e.clientY),c=el&&el.closest('.card');if(c)openPerson(c.dataset.id);else clearFocus()}});
+stage.addEventListener('pointercancel',up);
+stage.addEventListener('wheel',e=>{e.preventDefault();const r=stage.getBoundingClientRect();zoomAt(Math.exp(-e.deltaY*.0015),e.clientX-r.left,e.clientY-r.top)},{passive:false});
+world.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.classList.contains('card')){e.preventDefault();openPerson(e.target.dataset.id)}});
+const hint=$('#hint');let hintT=setTimeout(hideHint,6000);
+function hideHint(){clearTimeout(hintT);hint.style.opacity=0}
+
+function selCard(id){$$('.card.sel').forEach(c=>c.classList.remove('sel'));if(id){const c=$(`.card[data-id="${id}"]`);c&&c.classList.add('sel')}}
+function clearFocus(){world.classList.remove('focus');$$('.card.hl').forEach(c=>c.classList.remove('hl'));selCard(null)}
+function highlight(ids){clearFocus();world.classList.add('focus');ids.forEach(id=>{const k=$(`.card[data-id="${id}"]`);k&&k.classList.add('hl')});if(!showDNA)toggleDNA();fitIds(ids,.95)}
+let showDNA=true;const db=$('#b-dna');
+function toggleDNA(){showDNA=!showDNA;world.classList.toggle('nodna',!showDNA);db.setAttribute('aria-pressed',showDNA)}
+db.onclick=toggleDNA;
+$$('[data-fit]').forEach(b=>b.onclick=()=>{clearFocus();fit(b.dataset.fit)});
+const ctr=()=>{const r=stage.getBoundingClientRect();return[r.width/2,r.height/2]};
+$('#z-in').onclick=()=>zoomAt(1.25,...ctr());
+$('#z-out').onclick=()=>zoomAt(.8,...ctr());
+const leg=$('#legend'),lb=$('#b-leg');
+lb.onclick=()=>{const on=lb.getAttribute('aria-pressed')!=='true';lb.setAttribute('aria-pressed',on);leg.classList.toggle('show',on);if(innerWidth>640)leg.hidden=!on};
+if(innerWidth>640)lb.setAttribute('aria-pressed','true');
+
+/* ---------- people ---------- */
+const norm=t=>String(t).normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[’‘]/g,"'").toLowerCase();
+const texts=p=>[p.n,p.y,p.rl,...Object.values(p.f||{}),...(p.facts||[]),...(p.sib||[]),p.dna||'',...(p.src||[]),...(p.list||[]).map(l=>l[0])];
+const HAY=Object.fromEntries(P.map(p=>[p.id,texts(p).map(norm)]));
+let filt='all';
+function renderPeople(){
+  const q=norm($('#q').value.trim());
+  const ok=p=>(filt==='all'||(filt==='dna'?p.st==='dna':p.side===filt&&p.st!=='dna'))&&(!q||HAY[p.id].some(t=>t.includes(q)));
+  const hits=P.filter(ok);
+  $('#count').textContent=q||filt!=='all'?`${hits.length} ${hits.length===1?'person':'people'} found`:`${P.length} people and DNA groups`;
+  if(!hits.length){$('#plist').innerHTML=`<div class="empty">No one matches “${esc($('#q').value)}”. Try a surname, a townland or a year.</div>`;return}
+  const row=p=>{let snip='';
+    if(q&&!norm(p.n).includes(q)){const raw=texts(p),i=HAY[p.id].findIndex(t=>t.includes(q));if(i>=0){const t=String(raw[i]),k=Math.max(0,norm(t).indexOf(q)-30);snip=(k?'…':'')+t.slice(k,k+90)+(t.length>k+90?'…':'')}}
+    return `<button class="prow" data-id="${p.id}">${avatar(p)}<span class="tx"><b>${p.n}</b><small>${[p.y,p.rl].filter(Boolean).join(' · ')}</small>${snip?`<small class="snip">${esc(snip)}</small>`:''}</span><span class="chev" aria-hidden="true">›</span></button>`};
+  let h='';
+  for(let g=0;g<=6;g++){const list=hits.filter(p=>p.gen===g&&p.st!=='dna');if(list.length)h+=`<h2 class="sec">${g===0?'You, your sister and your wife':GL[g]}</h2><div class="group">${list.map(row).join('')}</div>`}
+  const d=hits.filter(p=>p.st==='dna');if(d.length)h+=`<h2 class="sec">DNA relatives and links</h2><div class="group">${d.map(row).join('')}</div>`;
+  $('#plist').innerHTML=h;
+}
+$('#q').addEventListener('input',renderPeople);
+$$('[data-f]').forEach(b=>b.onclick=()=>{filt=b.dataset.f;$$('[data-f]').forEach(x=>x.setAttribute('aria-pressed',x===b));renderPeople()});
+document.addEventListener('click',e=>{const b=e.target.closest('[data-id]');if(b&&!b.classList.contains('card'))openPerson(b.dataset.id)});
+
+/* ---------- lines ---------- */
+{
+  const docN=P.filter(p=>p.st==='doc'||p.st==='you').length, prob=P.filter(p=>p.st==='partial').length;
+  const line=l=>`<article class="line ${l.side}"><h3>${l.s}</h3><div class="home">${l.home}</div><ol>${l.ids.map(id=>{const p=byId[id];return `<li><button data-id="${id}"><span class="dot"></span><span><b>${p.n}</b><small>${[p.y,p.rl].filter(Boolean).join(' · ')}</small></span></button></li>`}).join('')}</ol></article>`;
+  $('#lines').innerHTML=`<div class="intro"><h2>Twelve family lines, all from north Kerry and mid Cork</h2>
+  <p>Every line traced so far farmed within a short drive of Tralee, Listowel or Macroom. Each runs from its earliest known ancestor down to where it joins your tree. Tap anyone for their records.</p>
+  <div class="stats"><div class="stat"><b>${docN}</b><span>documented people</span></div><div class="stat"><b>${prob}</b><span>probable, still to prove</span></div><div class="stat"><b>7</b><span>generations</span></div><div class="stat"><b>1810</b><span>earliest ancestor baptism found (Patrick Ferris, Causeway)</span></div></div></div>
+  <h2 class="sec">Paternal side · Barrett</h2><div class="lines">${LINES.filter(l=>l.side==='p').map(line).join('')}</div>
+  <h2 class="sec">Maternal side · Mulvihill</h2><div class="lines">${LINES.filter(l=>l.side==='m').map(line).join('')}</div>`;
+}
+
+/* ---------- dna ---------- */
+$('#dna').innerHTML=`<div class="intro"><h2>What the DNA shows</h2><p>Groups of 23andMe relatives who match each other, and where on the tree each group most likely connects.</p>
+ <div class="stats"><div class="stat"><b>1,502</b><span>DNA relatives on 23andMe</span></div><div class="stat"><b>98.5%</b><span>Irish ancestry</span></div><div class="stat"><b>R-CTS241</b><span>Barrett male line</span></div><div class="stat"><b>H</b><span>Coughlan–Corkery female line</span></div></div></div>
+ <h2 class="sec">DNA clusters</h2>
+ ${CLUSTERS.map((c,i)=>`<div class="cl"><h3>${c.t}</h3><div class="meta">${c.m}</div><ul>${c.li.map(x=>`<li>${x}</li>`).join('')}</ul><button class="btn" data-cl="${i}">Show on tree</button></div>`).join('')}
+ <p class="note">No parent has tested, so 23andMe can’t split matches by side. Placements come from shared matches and surnames. If a parent, aunt or uncle tested, every match would sort itself.</p>`;
+$$('[data-cl]').forEach(b=>b.onclick=()=>{show('tree');setHash('tree');highlight(CLUSTERS[+b.dataset.cl].hl)});
+
+/* ---------- sheet ---------- */
+const sheet=$('#sheet'), scrim=$('#scrim');
+const stLabel={doc:['doc','Documented'],partial:['partial','Probable'],dna:['dna','DNA'],you:['doc','You']};
+const famBtns=ids=>`<div class="fam">${ids.map(i=>byId[i]).map(p=>`<button data-id="${p.id}">${avatar(p)}<span>${p.n}<small>${p.rl}</small></span></button>`).join('')}</div>`;
+function openSheet(h,label){
+  sheet.innerHTML=`<div class="grab"></div><button class="ibtn close" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6 6 18"/></svg></button>`+h;
+  sheet.setAttribute('aria-label',label);sheet.classList.add('open');scrim.classList.add('open');sheet.scrollTop=0;
+  sheet.querySelector('.close').onclick=closeSheet;sheet.querySelector('.close').focus({preventScroll:true});
+}
+function personHTML(id){
+  const p=byId[id],[sc,sl]=stLabel[p.st]||['doc','Documented'];
+  let h=`<h2>${p.n}</h2><div class="sub">${[p.y,p.rl,p.id==='robert'?'':p.side==='m'?'maternal side':'paternal side'].filter(Boolean).join(' · ')}</div><span class="status ${sc}">${sl}</span>${p.chip?` <span class="status dna">${p.chip}</span>`:''}`;
+  if(p.f)h+='<h3>Details</h3><dl class="kv">'+Object.entries(p.f).map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('')+'</dl>';
+  if(p.facts)h+='<h3>'+(p.list?'Matches':'Records and notes')+'</h3><ul>'+p.facts.map(x=>`<li>${x}</li>`).join('')+'</ul>';
+  if(p.dna)h+=`<h3>DNA</h3><p>${p.dna}</p>`;
+  const par=parentsOf(id),sp=spousesOf(id),ch=childrenOf(id),sb=sibsOf(id);
+  if(par.length+sp.length+ch.length+sb.length){h+='<h3>Family on the tree</h3>';
+    [['Parents',par],['Spouse',sp],['Siblings',sb],['Children',ch]].forEach(([t,a])=>{if(a.length)h+=`<p style="margin:10px 0 6px;font-size:13px;color:var(--muted)">${t}</p>`+famBtns(a)})}
+  if(p.sib)h+='<h3>Brothers and sisters</h3><ul>'+p.sib.map(x=>`<li>${x}</li>`).join('')+'</ul>';
+  if(p.src)h+='<h3>Sources</h3><ul>'+p.src.map(x=>`<li>${x}</li>`).join('')+'</ul>';
+  h+=`<button class="btn" id="b-show">Show on tree</button>`;
+  return h;
+}
+let openId=null;
+function showPerson(id){
+  openId=id;openSheet(personHTML(id),byId[id].n);
+  $('#b-show').onclick=()=>{const t=id;closeSheet();show('tree');setTimeout(()=>{clearFocus();fitIds([t],1.1);selCard(t)},30)};
+  if(cur==='tree')selCard(id);
+}
+function openPerson(id){if(location.hash==='#p-'+id)showPerson(id);else setHash('p-'+id)}
+function closeSheet(){sheet.classList.remove('open');scrim.classList.remove('open');openId=null;if(location.hash.startsWith('#p-')||location.hash==='#about')setHash(cur)}
+scrim.onclick=closeSheet;
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&sheet.classList.contains('open'))closeSheet()});
+// swipe the sheet down to close (phones)
+{let y0=null;sheet.addEventListener('touchstart',e=>{y0=sheet.scrollTop<=0?e.touches[0].clientY:null},{passive:true});
+ sheet.addEventListener('touchend',e=>{if(y0!==null&&e.changedTouches[0].clientY-y0>90)closeSheet();y0=null},{passive:true});}
+
+function aboutHTML(){return `<h2>About this app</h2><div class="sub">Barrett Family History</div>
+ <p>Built from the Barrett Family History (v47, 16 October 2026) and Robert’s 23andMe results. Every person carries the records, dates and sources behind them, so relatives can check and add to the research.</p>
+ <h3>Put it on your home screen</h3>
+ <p style="font-weight:600;margin-bottom:6px">iPhone or iPad</p>
+ <ol class="steps"><li>Open the link in Safari.</li><li>Tap the Share button (the square with an arrow).</li><li>Choose <b>Add to Home Screen</b>, then <b>Add</b>.</li></ol>
+ <p style="font-weight:600;margin:14px 0 6px">Android</p>
+ <ol class="steps"><li>Open the link in Chrome.</li><li>Tap the ⋮ menu at the top right.</li><li>Choose <b>Add to Home screen</b> or <b>Install app</b>.</li></ol>
+ <h3>No internet? No problem</h3>
+ <p>Once added to your home screen from the family website, it keeps working with no signal. The single-file copy (Barrett-Family-History.html) needs no internet or account at all: open it in Chrome on Android, or on any computer. On an iPhone, tapping the file shows a plain reading copy with every person and record.</p>
+ <h3>Reading the tree</h3>
+ <ul><li>Teal cards: the Barrett (paternal) side. Plum cards: the Mulvihill (maternal) side.</li><li>Solid border: documented in a census, church or civil record. Dashed: probable, still to prove.</li><li>Dotted indigo lines and cards: DNA relatives and links worked out from DNA.</li></ul>
+ <h3>Privacy</h3><p class="note">This includes living family members and the names of DNA matches. Share the link with family rather than posting it publicly.</p>`}
+
+/* ---------- tabs and routing ---------- */
+const TABS=['tree','people','lines','dna'];let cur=null,treeReady=false;
+function show(t){
+  if(cur===t)return;cur=t;
+  TABS.forEach(k=>{$('#v-'+k).hidden=k!==t});
+  $$('[data-tab]').forEach(b=>b.toggleAttribute('aria-current',false)||b.dataset.tab===t&&b.setAttribute('aria-current','page'));
+  if(t==='tree'&&!treeReady){treeReady=true;requestAnimationFrame(startView)}
+}
+function setHash(h){if(location.hash!=='#'+h)location.hash=h;else route()}
+function route(){
+  const h=location.hash.slice(1);
+  if(h.startsWith('p-')&&byId[h.slice(2)]){if(!cur)show('tree');showPerson(h.slice(2));return}
+  if(h==='about'){if(!cur)show('tree');openSheet(aboutHTML(),'About');return}
+  if(sheet.classList.contains('open')){sheet.classList.remove('open');scrim.classList.remove('open');openId=null}
+  show(TABS.includes(h)?h:(cur||'tree'));
+}
+$$('[data-tab]').forEach(b=>b.onclick=()=>setHash(b.dataset.tab));
+$('#b-about').onclick=()=>setHash('about');
+addEventListener('hashchange',route);
+let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{if(cur==='tree'&&!world.classList.contains('focus'))startView()},150)});
+renderPeople();
+route();
+try{if('serviceWorker' in navigator&&!/claude\.ai|claudeusercontent/.test(location.hostname))navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}
+}
+</script>
+</body>
+</html>
